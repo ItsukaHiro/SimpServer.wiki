@@ -15,7 +15,7 @@ Phiên bản đúng của Java cho các phiên bản Minecraft:
 
 **You may ask:** "Tôi thấy có những phiên bản như Java 18, Java 20. Liệu tôi có thể sử dụng những phiên bản đó được không?"
 
-**Answer:** Yes. Nhưng theo cách Java được phát triển, Java 17 và Java 8 (cả Java 11 nữa thì phải) là những phiên bản LTS (được support lâu dài, cập nhật bảo mật và hiệu năng nhưng không thêm tính năng mới), còn những phiên bản khác thì chỉ khoảng nửa năm tới 1 năm là dừng cập nhật (chưa kể update tính năng của chúng cũng chả có nghĩa lý gì mới việc chơi Minecraft cả). Vậy nên tôi recommend anh em sử dụng các bản Java LTS được đề cập bên trên.
+**Answer:** Yes. Nhưng theo cách Java được phát triển, Java 17 và Java 8 (cả Java 11 nữa thì phải) là những phiên bản LTS (được support lâu dài, cập nhật bảo mật và hiệu năng nhưng không thêm tính năng mới), còn những phiên bản khác thì chỉ khoảng nửa năm tới 1 năm là dừng cập nhật (chưa kể update tính năng của chúng cũng chả có nghĩa lý gì với việc chơi Minecraft cả). Vậy nên tôi recommend anh em sử dụng các bản Java LTS được đề cập bên trên.
 ***
 
 ## **2. Lựa chọn Distribute phù hợp**
