@@ -38,7 +38,7 @@ Nếu bạn để ý, khá nhiều những launcher bên thứ ba recommend sử
 - Version: Chọn Java 17 hoặc Java 8 tuỳ theo phiên bản Minecraft mà anh em muốn chơi.
 Lúc này sẽ có 2 tuỳ chọn cho anh em: file.msi hoặc file.zip. Nếu anh em gà mờ máy tính thì có thể chọn .msi để khi tải về chỉ việc cài đặt thôi. Còn anh em nào thích tự chủ và biết cách dùng file nén thì có thể chọn .zip
 
-Việc còn lại là mở launcher lên, trong phần lớn trường hợp thì nó sẽ tự nhận diện (khi bạn cài đặt bằng .msi). Trường hợp không tự nhận hoặc bạn tải file.zip thì hãy nhảy xuống mục [Cài đặt Java bằng file.zip](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki#3-c%C3%A0i-%C4%91%E1%BA%B7t-java-t%E1%BB%AB-filezip).
+Việc còn lại là mở launcher lên, trong phần lớn trường hợp thì nó sẽ tự nhận diện (khi bạn cài đặt bằng .msi). Trường hợp không tự nhận hoặc bạn tải file.zip thì hãy nhảy xuống mục [Cài đặt Java bằng file.zip](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#3-c%C3%A0i-%C4%91%E1%BA%B7t-java-t%E1%BB%AB-filezip).
 ***
 
 ### **2.2. [Azul Zulu](https://www.azul.com/downloads/)**
