@@ -1,5 +1,3 @@
-# **Cài đặt Java**
-***
 Bài này được lên cho những ai đang sử dụng những launcher không phải Official Launcher. Nói cách khác, nếu bạn đang dùng Official Launcher, bỏ qua bài này luôn đi.
 Đối với những launcher bên thứ 3 thì thường bạn sẽ phải cài Java bằng tay, vậy nên đôi khi bạn sẽ cài nhầm phiên bản Java hoặc là sử dụng những bản Java không có hiệu năng tốt.
 ***
