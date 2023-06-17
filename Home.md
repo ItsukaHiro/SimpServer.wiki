@@ -8,4 +8,4 @@ Address: Hidden
 - Những mods nên cài
 - cách dùng và những thứ cần biết về súng của server
 - công thức chế tạo item
-- lưu ý (chỉ truy cập vào đây nếu bạn là người chơi bản BE/PE 
+- lưu ý (chỉ truy cập vào đây nếu bạn là người chơi bản BE/PE) 
