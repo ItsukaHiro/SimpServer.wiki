@@ -47,7 +47,7 @@ Việc còn lại là mở launcher lên, trong phần lớn trường hợp th�
 
 ![image](https://github.com/ItsukaHiro/Simping-Resource-Pack/assets/64533662/567c8883-7e01-405a-9eb9-ee4f8025f511)
 
-Nhìn quen không? Uh, các mục và cách chọn y hệt với Temurin thôi.
+Nhìn quen không? Uh, các mục và cách chọn y hệt với [Temurin](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#21-adoptium-eclipse-temurin) thôi.
 ***
 
 *Thực ra tính viết về Open JDK, nhưng tải nó lằng nhắng quá nên skip*
