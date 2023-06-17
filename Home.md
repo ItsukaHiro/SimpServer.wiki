@@ -8,4 +8,4 @@ Address: Hidden
 - Những mods nên cài
 - [Lưu ý khi sử dụng súng.](https://github.com/ItsukaHiro/SimpServer/wiki/L%C6%B0u-%C3%BD-khi-s%E1%BB%AD-d%E1%BB%A5ng-s%C3%BAng-trong-Server)
 - công thức chế tạo item
-- [lưu ý /**chỉ truy cập vào đây nếu bạn là người chơi bản BE/PE**](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/BE-PE-warning)
+- [Lưu ý **DÀNH RIÊNG CHO NGƯỜI CHƠI MINECRAFT BE/PE**](https://github.com/ItsukaHiro/SimpServer/wiki/Bedrock-Edition---Pocket-Edition----Warning)
