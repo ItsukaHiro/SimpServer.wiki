@@ -2,7 +2,7 @@
 ***
 
 - [Official Launcher](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng#1-official-launcher---premium)
-- Prism Launcher
+- [Prism Launcher](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng#2-prism-launcher---premium)
 - Legacy Launcher
 
 ## **[1. Official Launcher](https://www.minecraft.net/en-us/download)** - Premium
@@ -46,7 +46,7 @@ Prism Launcher là một bản fork của Poly Launcher, thứ cũng là fork c�
 
 ![Giao diện của Legacy Launcher](https://llaun.ch/_next/static/media/en-dark-main.6aa6861f.png)
 
-Vốn được tạo ra từ cha đẻ của thằng khứa TLauncher (uh và nó sẽ có mặt ở bên những launcher bạn không nên động vào), Legacy Launcher có đủ những tính năng bạn sẽ tìm thấy ở TLauncher, nên có thể nói đây là lựa chọn hoàn hảo cho những ai chưa mua game nhưng vẫn muốn trải nghiệm Minecraft với đầy đủ tính năng mà không muốn bị thằng khứa nào đó thu thập dữ liệu mà không biết.
+Hàng cho nhà giàu xong rồi, giờ tới hàng cho con nhà nghèo (hoặc là bạn éo thích bỏ tiền =)). Vốn được tạo ra từ cha đẻ của thằng khứa TLauncher (uh và nó sẽ có mặt ở bên những launcher bạn không nên động vào), Legacy Launcher có đủ những tính năng bạn sẽ tìm thấy ở TLauncher, nên có thể nói đây là lựa chọn hoàn hảo cho những ai chưa mua game nhưng vẫn muốn trải nghiệm Minecraft với đầy đủ tính năng mà không muốn bị thằng khứa nào đó thu thập dữ liệu mà không biết.
 
 ### Lợi ích khi dùng Legacy Launcher:
 - Free, of course. Là một crack launcher, Legacy cho phép bạn chơi Minecraft mà không tốn đồng nào cả. Cơ mà khuyên thật, mua game đi.
