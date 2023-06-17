@@ -1,7 +1,7 @@
 # **Những launcher khuyên dùng**
 ***
 
-- Official Launcher
+- [Official Launcher](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng#1-official-launcher---premium)
 - Prism Launcher
 - Legacy Launcher
 
