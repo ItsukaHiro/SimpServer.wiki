@@ -1,4 +1,4 @@
-# **đây là các điều cần biết về súng của server**
+# **các điều cần biết về súng của server**
 ***
 - nút Q: nạp đạn
 - chuột phải: bắn
