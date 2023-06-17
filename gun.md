@@ -14,5 +14,6 @@
 - súng không thể phù phép hay sơn như free fire
 - sau mỗi lần sửa súng thì độ bền súng sẽ giảm đi 1 sau mỗi lần sửa
 - hầu hết các loại súng khi cầm sẽ làm giảm tốc độ di chuyển của người chơi 
-- 
+- bạn không thể dùng súng khi đang đeo khiên ở tay phụ
+- **TUYỆT ĐỐI KHÔNG CHO SÚNG SANG TAY PHỤ**
 ***
