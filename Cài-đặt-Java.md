@@ -84,4 +84,4 @@ Trong trường hợp của GraalVM (hoặc là bạn tải file.zip của Azul 
 - Mở launcher lên, tìm vào mục Java path (Cái này thường nằm trong setting của Launcher).
 - Click vào nó (hoặc là dấu "..." bên cạnh) để mở cửa sổ chọn file.
 - Tìm tới file [**javaw.exe**] thuộc thư mục [**bin**] trong cái thư mục bạn vừa giải nén.
-- Chọn cái file đó. Vậy là việc cài đặt Java rồi. Phần còn lại điều chỉnh RAM theo dung lượng RAM mà máy bạn có là được (Recommend 4GB đổ lên).
+- Chọn cái file đó. Vậy là xong việc cài đặt Java rồi. Phần còn lại điều chỉnh RAM theo dung lượng RAM mà máy bạn có là được (Recommend 4GB đổ lên).
