@@ -80,7 +80,7 @@ Lúc này, nó sẽ yêu cầu bạn đăng nhập tài khoản Oracle. Hãy đ�
 ## **3. Cài đặt Java từ file.zip**
 
 Trong trường hợp của GraalVM (hoặc là bạn tải file.zip của Azul Zulu hoặc Temurin), hãy làm theo các bước sau:
-- Giải nén cái file.zip đó ra. Hãy giải nén nó ở nơi dễ dàng truy cập, ví dụ như tạo 1 thư mục mở ở ổ C: rồi giải nén vào nó (Like: "**C:\Java\**").
+- Giải nén cái file.zip đó ra. Hãy giải nén nó ở nơi dễ dàng truy cập, ví dụ như tạo 1 thư mục mở ở ổ C: rồi giải nén vào nó (Like: **C:\Java\**).
 - Mở launcher lên, tìm vào mục Java path (Cái này thường nằm trong setting của Launcher).
 - Click vào nó (hoặc là dấu "..." bên cạnh) để mở cửa sổ chọn file.
 - Tìm tới file [**javaw.exe**] thuộc thư mục [**bin**] trong cái thư mục bạn vừa giải nén.
