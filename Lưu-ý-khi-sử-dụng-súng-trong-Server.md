@@ -17,7 +17,7 @@ Uh thì để mô phỏng lại cơ chế súng ngoài đời và một số gam
 - Bạn **CÓ THỂ** vừa di chuyển vừa bắn nhưng KHÔNG THỂ **VỪA CHẠY VỪA BẮN**.
 - Mỗi khi cầm súng lên hoặc aim (nhắm / bật tâm) thì sẽ có một khoảng delay nhỏ trước khi bạn có thể bóp cò súng.
 - Súng không thể sử dụng ở dưới nước (tôi không biết bro định làm gì nhưng đừng làm vậy, nhất là ngoài đời, thủng màng nhĩ đấy)
-- Độ toả đạn (hoặc có thể gọi là độ lệch tâm) và độ giật của súng được giảm khá nhiều khi đừng yên / quỳ (ít nhất), càng di chuyển độ lệch và giật càng cao - tất nhiên là trừ dòng shotgun.
+- Độ toả đạn (hoặc có thể gọi là độ lệch tâm) và độ giật của súng được giảm khá nhiều khi đừng yên / quỳ (ít nhất), càng di chuyển độ lệch và giật càng cao - tất nhiên là trừ dòng shotgun (cơ mà giật thì có).
 - Độ toả đạn khi bật tâm luôn bằng 0 (vì tôi thích thế :) - cũng trừ dòng shotgun nốt), độ giật cũng sẽ được giảm đáng kể.
 - Súng ngoài đời nó nặng, right? Vậy nên gần như tất cả các loại súng đều làm giảm tốc độ khi được cầm trên tay.
 - Bạn **KHÔNG THỂ** cầm súng bên tay trái, cũng như dùng súng khi đang có item bất kì bên tay trái (đừng thử đặt súng vào tay trái trong kho đồ, không đổi về được đâu).
