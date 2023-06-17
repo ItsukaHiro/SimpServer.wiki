@@ -1,5 +1,3 @@
-# **các điều cần biết về súng của server**
-***
 - nút Q: nạp đạn
 - chuột phải: bắn
 - chuột trái: ngắm bắn/dừng ngắm bắn
