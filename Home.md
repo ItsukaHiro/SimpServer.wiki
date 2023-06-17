@@ -6,6 +6,6 @@ Address: Hidden
 - [Cách cài đặt Java.](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java)
 - Hướng dẫn cài mods
 - Những mods nên cài
-- [Lưu ý khi sử dụng súng.](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/gun)
+- [Lưu ý khi sử dụng súng.](https://github.com/ItsukaHiro/SimpServer/wiki/L%C6%B0u-%C3%BD-khi-s%E1%BB%AD-d%E1%BB%A5ng-s%C3%BAng-trong-Server)
 - công thức chế tạo item
 - [lưu ý /**chỉ truy cập vào đây nếu bạn là người chơi bản BE/PE**](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/BE-PE-warning)
