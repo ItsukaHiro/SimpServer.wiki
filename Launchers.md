@@ -12,5 +12,5 @@ Một vài game khác có thể gọi là Client (hoặc chính Minecraft đôi 
 
 ## **List Launcher**
 
-- [Launcher khuyên dùng](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng)
+- [Launcher khuyên dùng](https://github.com/ItsukaHiro/SimpServer/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng)
 - Launcher nên tránh sử dụng
