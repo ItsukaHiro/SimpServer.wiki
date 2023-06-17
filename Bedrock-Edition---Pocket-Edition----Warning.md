@@ -1,7 +1,5 @@
-# **lưu ý dành cho người chơi BE/PE trong server**
-***
-**một vài lỗi và hạn chế sẽ xảy ra với người chơi BE/PE:**
-- không thể dùng chức năng ngắm bắn của súng
-- một vài texture của giáp mới trong server sẽ bị lỗi khi hiển thị bên BE/PE
-- nạp đạn thủ công sẽ lâu hơn java
-***
+Sau đây là một vài lỗi và hạn chế sẽ xảy ra với người chơi BE/PE:
+
+- Không thể dùng chức năng nhắm bắn của súng (cái Aim súng ấy).
+- Một vài texture của giáp mới trong server sẽ bị lỗi khi hiển thị bên BE/PE.
+- Nạp đạn thủ công lâu hơn so với bên Java.
