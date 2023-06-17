@@ -29,7 +29,8 @@ Well, tất cả chúng ta đều biết là khi mua Minecraft, chúng ta sẽ t
 ![Giao diện của Prism Launcher](https://prismlauncher.org/img/built/w2wXVC7rR1-1030.webp)
 
 Prism Launcher là một bản fork của Poly Launcher, thứ cũng là fork của MultiMC (lol =))). Prism được sinh ra để thế chỗ cho Poly thì mà... uh đọc cái note ở trên đi, lười gõ lại quá =)).
-*Cho ai chưa biết: Fork là một thuật ngữ được sử dụng để chỉ việc 1 web, app,... nào đó được xây dựng dựa trên 1 web, app,... khác.Đây là launcher cá nhân tôi đang dùng, và cũng khuyên anh em nào đã mua game nên dùng (thay cho cái của nợ Official, thề chứ tôi ghét cái Official vcl ấy)*
+Cho ai chưa biết: Fork là một thuật ngữ được sử dụng để chỉ việc 1 web, app,... nào đó được xây dựng dựa trên 1 web, app,... khác.
+Đây là launcher cá nhân tôi đang dùng, và cũng khuyên anh em nào đã mua game nên dùng (thay cho cái của nợ Official, thề chứ tôi ghét cái Official vcl ấy)
 
 ### Lợi ích khi dùng Prism Launcher:
 - Tiện, cực kì tiện. Bạn hoàn toàn có thể quản lý instance cực kì dễ dàng, chưa kể đó là việc cài đặt các mod loader được launcher thực hiện một cách tự động, 1 nút bấm là xong.
