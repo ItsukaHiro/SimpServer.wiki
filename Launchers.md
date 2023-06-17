@@ -6,7 +6,7 @@ Lưu ý chút là ở đây sẽ chỉ có những launcher mang tính chất un
 
 ## **Launcher là gì ?**
 
-Một vài game khác có thể gọi là Client (hoặc chính Minecraft đôi khi cũng gọi nó là client) là trình khởi động game. Nói đơn giản, để có thể bật được Minecraft lên thì bạn cần phải thông qua một Launcher, và nó cũng có nhiệm vụ update game cho bạn. Ngoài ra nếu bạn là người chơi nhiều phiên bản trên cùng một thiết bị, launcher cũng hoạt động như một trình quản lý các phiên bản đó, để nếu bạn thích thì hoàn toàn có thể nhảy ngược về phiên bản 1.8.9 để chơi, no problem.
+Một vài game khác có thể gọi là Client (hoặc chính Minecraft đôi khi cũng gọi nó là client) là trình khởi động game. Nói đơn giản, để có thể bật được Minecraft lên thì bạn cần phải thông qua một Launcher, và nó cũng có nhiệm vụ update game cho bạn. Ngoài ra nếu bạn là người chơi nhiều phiên bản trên cùng một thiết bị (gọi là các instance), launcher cũng hoạt động như một trình quản lý các phiên bản đó, để nếu bạn thích thì hoàn toàn có thể nhảy ngược về phiên bản 1.8.9 để chơi, no problem. Hoặc đôi khi chơi 2 phiên bản 1.19.4 nhưng cho các mục đích khác nhau.
 ***
 
 ## **List Launcher**
