@@ -6,5 +6,6 @@ Address: Hidden
 - [Cách cài đặt Java](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java)
 - Hướng dẫn cài mods
 - Những mods nên cài
-- Nguổn tải mod uy tín
-- Những điểm đặc biệt của server
+- cách dùng và những thứ cần biết về súng của server
+- công thức chế tạo item
+- lưu ý (chỉ truy cập vào đây nếu bạn là người chơi bản BE/PE 
