@@ -4,6 +4,8 @@
 - [Official Launcher](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng#1-official-launcher---premium)
 - [Prism Launcher](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng#2-prism-launcher---premium)
 - [Legacy Launcher](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/Launchers-khuy%C3%AAn-d%C3%B9ng#3-legacy-launcher---piracy)
+***
+
 
 ## **[1. Official Launcher](https://www.minecraft.net/en-us/download)** - Premium
 ***
@@ -38,7 +40,7 @@ Cho ai chưa biết: Fork là một thuật ngữ được sử dụng để ch�
 - Quản lý resource pack, mods, screenshots,... và rất nhiều thứ khác.
 
 ### Hạn chế của Prism Launcher:
-- Phải cài đặt Java thủ công: Uh thì hầu hết cái Launcher không chính chủ đều phải vậy, nhưng bạn hoàn toàn có thể đọc về cách tải và cài đặt Java tại đây [Đang update]
+- Phải cài đặt Java thủ công: Uh thì hầu hết cái Launcher không chính chủ đều phải vậy, nhưng bạn hoàn toàn có thể đọc về cách tải và cài đặt Java tại [đây](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java).
 ***
 
 ## **[3. Legacy Launcher](https://llaun.ch/en)** - Piracy
@@ -55,7 +57,7 @@ Hàng cho nhà giàu xong rồi, giờ tới hàng cho con nhà nghèo (hoặc l
 
 ### Hạn chế của Legacy Launcher:
 - Uh thì vì nó là crack launcher, nên nếu muốn dùng skin thì bạn phải sử dụng đúng instances được hỗ trợ.
-- Java phải cài thủ công. Hướng dẫn cài tại đây [Đang update]
+- Java phải cài thủ công. Hướng dẫn cài tại [đây](https://github.com/ItsukaHiro/Simping-Resource-Pack/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java).
 ***
 
 Nếu bạn không thấy Launcher mà bạn đang dùng ở đây, có thể ngó qua Những launcher bạn không nên động vào để xem có đang vô tình rước hoạ vào thân không.
