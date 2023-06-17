@@ -1,7 +1,7 @@
 Uh thì... tuy server có chơi súng đấy, cơ mà đây vẫn chỉ là Minecraft, và có nhưng giới hạn là ta không thể làm gì được (trừ khi chơi mod, và bạn thấy đấy, server này không cài mod vẫn chơi bình thường) nên là sau đây là bảng những gì bạn cần nhớ khi dùng súng tại cái server này.
 ***
 
-## **Bản nút điều khiển**
+## **Bảng nút điều khiển**
 
 - Bắn: Chuột phải (Đặt block)
 - Nhắm/Aim: Chuột trái (Phá block)
