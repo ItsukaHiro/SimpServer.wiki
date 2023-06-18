@@ -72,4 +72,4 @@ Cơ bản cách cài đặt Fabric Loader với Prism Launcher chả khác quái
 ### 2.3. Đối với Legacy Launcher (hoặc cái Launcher tương tự)
 Vẫn là đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods#13-%C4%91%E1%BB%91i-v%E1%BB%9Bi-legacy-launcher-ho%E1%BA%B7c-c%C3%A1i-launcher-t%C6%B0%C6%A1ng-t%E1%BB%B1) và *cứ chỗ nào có chữ "Forge" thì thay bằng chữ "Fabric"*, vậy là xong.
 
-Tất nhiên nếu bạn không tìm thấy phiên bản hỗ trợ thì bạn sẽ phải cài nó bằng tay, đọc tại đây.
+Tất nhiên nếu bạn không tìm thấy phiên bản hỗ trợ thì bạn sẽ phải cài nó bằng tay, đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods#21-c%C3%A0i-%C4%91%E1%BA%B7t-cho-official-launcher--nh%E1%BB%AFng-launcher-kh%C3%B4ng-t%E1%BB%B1-c%C3%A0i-mod-loader).
