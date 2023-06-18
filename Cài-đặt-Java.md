@@ -93,4 +93,4 @@ Nếu mà bạn không chỉ muốn cài đặt Java để chơi Minecraft, mà 
 
 *NOTE_2: Để tiện lơi nhất, bạn có thể cài đặt thêm [Temurin](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#21-adoptium-eclipse-temurin) hoặc [Azul Zulu](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#22-azul-zulu) bản JDK (khi muốn phát triển apps) hoặc JRE (khi chỉ cần chạy file.jar). Khi đó bạn cũng có thể skip qua toàn bộ phần bên dưới.*
 
-*NOTE_3: Vốn định viết hướng dẫn chi tiết, cơ mà nó lỗi vcl nên là anh em đọc **NOTE_2** nha.
+*NOTE_3: Vốn định viết hướng dẫn chi tiết, cơ mà nó lỗi vcl nên là anh em đọc **NOTE_2** nha.*
