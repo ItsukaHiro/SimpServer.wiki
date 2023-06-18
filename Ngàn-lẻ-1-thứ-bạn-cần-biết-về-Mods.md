@@ -5,6 +5,6 @@ Song, không phải ai cũng biết cách làm thế nào để cài mods. Vậy
 
 [1. Mod Loader là gì ?](https://github.com/ItsukaHiro/SimpServer/wiki/Mod-Loaders)
 
-2. Cách để cài đặt mod cho Minecraft.
+[2. Cách để cài đặt mod cho Minecraft.](https://github.com/ItsukaHiro/SimpServer/wiki/How-to-c%C3%A0i-mods-%3F)
 
 3. Những mods nên dùng và nguồn tải uy tín.
