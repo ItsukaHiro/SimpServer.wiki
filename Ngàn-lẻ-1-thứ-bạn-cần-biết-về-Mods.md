@@ -3,6 +3,6 @@ Mods - Thứ có thể nói là đã giữ cho Minecraft sống suốt 10 năm q
 Song, không phải ai cũng biết cách làm thế nào để cài mods. Vậy nên bài viết này được viết để hướng dẫn anh em cách cài đặt mods. Cùng như những mods anh em nên sử dụng.
 ***
 
-1. Mod Loader là gì ?
+[1. Mod Loader là gì ?](https://github.com/ItsukaHiro/SimpServer/wiki/Mod-Loaders)
 2. Cách để cài đặt mod cho Minecraft.
 3. Những mods nên dùng và nguồn tải uy tín.
