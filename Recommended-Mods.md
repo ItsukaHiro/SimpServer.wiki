@@ -108,3 +108,11 @@ Bạn đi vào rừng vào FPS tụt không phanh? Do lá cây đấy. Nhưng b�
 Một mod voicechat với rất nhiều tính năng hay ho (ngon nhất là chống ồn). Server đợt tới cũng dùng Mod này (chính xác là bản Plugin của nó) để dùng cho server, cho phép những ai cài mod có thể nói chuyện với nhau ngay trong game. Ngoài ra nó cũng đóng vai trò quan trọng trong 1 tính năng phụ của server.
 
 **NOTE:** Bản 2.0.5 đang bị lỗi. Anh em hãy tải bản 2.0.6 Pre-release để không bị crash game khi đang settings
+***
+
+# [EMI](https://modrinth.com/mod/emi)
+- Mod Loader: Fabric, Forge, Quilt
+- Version: 1.18.2 -> NEWEST
+
+Một mod cực kì hữu dụng cho những anh em não cá vàng: Cho anh em biết công thức craft của các item trong game (hình như có support cả công thức custom nữa thì phải).
+***
