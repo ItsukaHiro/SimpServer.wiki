@@ -9,7 +9,6 @@ Hầu hết các mod của Fabric đều cần FabricAPI để chạy (thực ra
 
 ### NOTE_3: SAO NHIỀU FABRIC THẾ!?
 Uh thì... tại tôi dùng Fabric mà :V
-
 ***
 
 # [Sodium](https://modrinth.com/mod/sodium)
@@ -44,6 +43,16 @@ Một mod có tác dụng tối ưu và sửa một vài lỗi liên quan hiệu
 
 Bản port cho Forge (unofficial): [Canary](https://modrinth.com/mod/canary), [Radium](https://modrinth.com/mod/radium).
 ***
+
+# [Iris Shaders](https://modrinth.com/mod/iris)
+- Mod Loader: Fabric
+- Version: 1.16.5 -> NEWEST
+
+Bạn muốn chơi Shader nhưng tôi không hướng dẫn cài Optifine? Đây. Cài Iris vào.
+
+**NOTE**: Nếu bạn cài Sodium và muốn dùng Iris Shaders thì phải cài thêm [Indium](https://modrinth.com/mod/indium). Còn nếu không chơi Sodium thì thôi.
+
+Bản port cho Forge (unofficial): [Oculus](https://modrinth.com/mod/oculus)
 
 # [FerriteCore](https://modrinth.com/mod/ferrite-core)
 - Mod Loader: Fabric
