@@ -15,7 +15,7 @@ Uh thì... tại tôi dùng Fabric mà :V
 - Mod Loader: Fabric
 - Version: 1.16.3 -> NEWEST
 
-Bạn từng nghĩ rằng chơi Minecraft 120FPS với Optifine là ngon rồi uh ? **VỨT!** Với Sodium, bạn hoàn toàn có thể chơi Minecraft với 300FPS mà chả phải lo nghĩ gì. Đây có thể nói là một trong những lý khiên Fabric là lựa chọn của tôi thay cho Forge. Recommend dùng chung với [Sodium Extra](https://modrinth.com/mod/sodium-extra) và [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options).
+Bạn từng nghĩ rằng chơi Minecraft 120FPS với Optifine là ngon rồi uh ? **VỨT!** Với Sodium, bạn hoàn toàn có thể chơi Minecraft với 300FPS mà chả phải lo nghĩ gì. Đây có thể nói là một trong những lý khiến Fabric là lựa chọn của tôi thay cho Forge. Recommend dùng chung với [Sodium Extra](https://modrinth.com/mod/sodium-extra) và [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options).
 
 Ngoài ra, nếu bạn vẫn muốn dùng với Forge thì có thể ngó qua bản port (unofficial): [Rubidium](https://modrinth.com/mod/rubidium) + [Rubidium Extra](https://modrinth.com/mod/rubidium-extra) + [TexTrue's Rubidium Options](https://modrinth.com/mod/textrues-rubidium-options).
 ***
