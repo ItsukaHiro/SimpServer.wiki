@@ -91,37 +91,6 @@ Nếu mà bạn không chỉ muốn cài đặt Java để chơi Minecraft, mà 
 
 *NOTE_1: Nếu bạn muốn cài mods, chỉ cần thực hiện những việc sau khi launcher bạn sử dụng không tự động cài mod loader mà phải cài bằng tay. Nếu launcher của bạn hỗ trợ cài đặt mod loader tự động, bạn có thể bỏ qua phần này.*
 
-*NOTE_1: Để tiện lơi nhất, bạn có thể cài đặt thêm [Temurin](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#21-adoptium-eclipse-temurin) hoặc [Azul Zulu](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#22-azul-zulu) bản JDK (khi muốn phát triển apps) hoặc JRE (khi chỉ cần chạy file.jar). Khi đó bạn cũng có thể skip qua toàn bộ phần bên dưới.*
+*NOTE_2: Để tiện lơi nhất, bạn có thể cài đặt thêm [Temurin](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#21-adoptium-eclipse-temurin) hoặc [Azul Zulu](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#22-azul-zulu) bản JDK (khi muốn phát triển apps) hoặc JRE (khi chỉ cần chạy file.jar). Khi đó bạn cũng có thể skip qua toàn bộ phần bên dưới.*
 
-- Mở Windows Start, tìm kiếm từ khoá `Edit the system environment variables`
-
-![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/c5057e89-367c-4c95-aff6-cc59839d4e20)
-
-- Mở nó lên, một cửa số mới hiện ra, hãy chọn `Environment Variables`:
-
-![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/c2ad5326-e55f-4084-a6bb-7712d4b301d2)
-
-- Lúc này, một cửa số lớn với 2 mục lớn `User Variables` [bên trên] và `System Variables` [bên dưới] sẽ mở ra.
-
-![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/96cf71e6-328e-41dd-824a-6ee8fcd86e55)
-
-Nhìn xuống `System Variables` và tìm dòng `JAVA_HOME`. Nếu thấy hãy click vào nó vào chọn `Edit`. Nếu không thấy, chọn `New`.
-
-![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/110cf81e-ceb7-4527-8992-a2766776a4b0)
-
-- Cửa số phía trên sẽ mở ra: Tại phần `Variable Name`, nhập `JAVA_HOME` (nếu bước phía trên bạn chọn `Edit` thì cứ để nguyên là `JAVA_HOME`). Phần `Variable Value`, hãy viết đường dẫn tới thưc mục bạn đã giải nén file.zip ở trên [Tips: Bạn có thể dùng nút `Browse Directory...`] - Trên là ví dụ của tôi. Để dễ hình dung, đây là những gì bên trong thư mục mẫu của tôi:
-
-![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/366ed784-2765-4fc7-ac10-0a98a234cc22)
-
-- Làm tương tự 2 bước vừa rồi với mục `PATH` (cũng nằm trong `System Variables`). Lần này mục `Variable Value`, hãy chỉ vào thư mục `bin` trong thư mục Java bạn đã giải nén.
-
-![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/6fbe46ae-9e83-4ff6-bde3-784e0ccd824d)
-
-- Bây giờ hãy lưu lại mọi thay đổi bằng việc bấm nào nút `OK`.
-
-- Bước cuối để chạy bất kì một file.jar nào: mở Command Prompt với quyền admin (`Run as administrator`).
-
-- Nhập đoạn mã sau và enter (**LƯU Ý**: Thay <path> bằng đường dẫn tới thư muc Java của bạn):
-
-``assoc .jar=jarfile
-ftype jarfile="<path>\bin\javaw.exe" "%1"``
+*NOTE_3: Vốn định viết hướng dẫn chi tiết, cơ mà nó lỗi vcl nên là anh em đọc **NOTE_2** nha.
