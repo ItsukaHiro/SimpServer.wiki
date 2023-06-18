@@ -15,5 +15,6 @@ lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để b�
 - GawrGura: GaaoGura
 - Mori Calliope: moricalliopeEN
 - Takanashi Kiara: Kiara_HOLOEN
+- Watson Amelia: amwatson
 
  
