@@ -46,7 +46,7 @@ Còn nếu muốn cài Forge vào instance đang có, Right-Click vào instances
 
 Tại sidebar bên phải, chọn `Install Forge` và chọn phiên bản. Xong!
 
-### 1.2. Đối với Legacy Launcher (hoặc cái Launcher tương tự)
+### 1.3. Đối với Legacy Launcher (hoặc cái Launcher tương tự)
 Legacy Launcher cũng hỗ trợ cài Mod Loader cực kì đơn giản. Tại phần chọn instances:
 
 ![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/a46df641-5f42-4913-a279-2a72b7263582)
@@ -67,4 +67,7 @@ Bây giờ hãy chọn `Minecraft Version`, `Loader Version` (thường là cái
 Sau khi cài đặt xong, hãy vào Launcher và tìm tới instance có tên Fabric (biểu tượng là cái bản vẽ banner trong Minecraft) rồi mở lên thôi.
 
 ### 2.2. Đối với Prism Launcher (hoặc các fork của Multi Launcher)
-Cơ bản cách cài đặt Fabric Loader với Prism Launcher chả khác quái vì việc bạn cài Forge Loader cả. Cứ đọc tại 
+Cơ bản cách cài đặt Fabric Loader với Prism Launcher chả khác quái vì việc bạn cài Forge Loader cả. Cứ đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods#12-%C4%91%E1%BB%91i-v%E1%BB%9Bi-prism-launcher-ho%E1%BA%B7c-c%C3%A1c-fork-c%E1%BB%A7a-multi-launcher) và trong đầu thì hiểu rằng *cứ chỗ nào có chữ "Forge" thì thay bằng chữ "Fabric"*, vậy là xong!
+
+### 2.3. Đối với Legacy Launcher (hoặc cái Launcher tương tự)
+Vẫn là đọc tại 
