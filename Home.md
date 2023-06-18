@@ -4,8 +4,7 @@ Address: Hidden
 
 - [Launchers là gì và những cái (không) nên dùng.](https://github.com/ItsukaHiro/SimpServer/wiki/Launchers)
 - [Cách cài đặt Java.](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java)
-- Hướng dẫn cài mods
-- Những mods nên cài
+- [Ngàn lẻ một những thứ về Mods Minecraft.](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods)
 - [Lưu ý khi sử dụng súng.](https://github.com/ItsukaHiro/SimpServer/wiki/L%C6%B0u-%C3%BD-khi-s%E1%BB%AD-d%E1%BB%A5ng-s%C3%BAng-trong-Server)
 - công thức chế tạo item
 - name acc minecraft của các vtuber **ấn vào đây nếu bạn muốn sử dụng skin của oshi trong server**
