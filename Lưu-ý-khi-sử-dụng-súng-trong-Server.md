@@ -36,4 +36,4 @@ Uh thì để mô phỏng lại cơ chế súng ngoài đời và một số gam
 - Nhớ vụ nút Q để reload không? Bạn sẽ hỏi là làm sao để thả súng? Uh thì... Mở kho đồ lên và vứt nó ra bằng tay :V
 - Đây không phải là Free Fire, súng không thể sơn và tăng DMG (Thực ra là sơn được nhưng đội Design đang bận rồi =)). Và dĩ nhiên là súng không thể phù phép (Imagine thằng nào đó nghĩ rằng súng có thể dùng Infinity :V).
 - RPG-7 (uh server có khẩu đó) là khẩu mà **ĐỪNG BAO GIỜ** nghĩ tới vụ Rocket Jump. Đứng đủ gần đã bay màu rồi chứ đứng nói tới bắn xuống chân.
- Desert Eagle là khẩu súng duy nhất có thể dùng bình thường khi có item bất kì ở tay phụ
+- Desert Eagle là khẩu súng duy nhất có thể dùng bình thường khi có item bất kì ở tay phụ
