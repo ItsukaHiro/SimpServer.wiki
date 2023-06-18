@@ -9,7 +9,11 @@ cấu trúc: **/skin set <tên>**
 - hãy thay phần "<tên>" bằng tên của 1 tài khoản chính chủ từ mojang, khi đó skin của tài khoản đó sẽ áp dụng lên bạn
 - nếu muốn đặt skin vtuber hãy lướt tiếp xuống dưới
 ***
+# **tên các tài khoản của vtuber:**
+lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để bạn biết tên acc đó là của ai
 
-
+- GawrGura: GaaoGura
+- Mori Calliope: moricalliopeEN
+- Takanashi Kiara: Kiara_HOLOEN
 
  
