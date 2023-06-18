@@ -9,7 +9,11 @@ Hầu hết các mod của Fabric đều cần FabricAPI để chạy (thực ra
 ### NOTE_3: SAO NHIỀU FABRIC THẾ!?
 Uh thì... tại tôi dùng Fabric và nó chạy tốt hơn :V
 ***
+# OPTIFINE (tôi không để link tải vì nó đã nằm sẵn trong các launcher)
+- vesion: 1.2.5 -> NEWEST
 
+đây là sự lựa chọn **basic (cơ bản)** nhất nếu bạn muốn game chạy mượt hơn và không lằng nhằng như những cái khác, bạn chỉ cần chọn phiên bản có đi kèm chữ "**optifine** <số phiên bản>" là có thể sử dụng, **nhưng** từ sau phiên bản 1.17 trở đi nó đã quá tệ về mặt tối ưu và giảm lag game dẫn đến fps game không ổn định được quá lâu nhất là với máy yếu và có thể gây **crash (văng)** game
+- tất nhiên sự lựa chọn là nằm ở bạn, không phải lão ItsukaHiro :v
 ***
 
 # [Sodium](https://modrinth.com/mod/sodium)
