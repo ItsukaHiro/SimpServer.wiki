@@ -77,7 +77,7 @@ Bạn vừa muốn chơi Minecraft vừa muốn dùng Web để xem hướng d�
 - Version: 1.18.2 -> NEWEST
 - Dependence: [YetAnotherConfigLib](https://modrinth.com/mod/yacl)
 
-Debugify là mod chuyên cho sửa lỗi. Hầu hết các lỗi khó chịu có thể tìm thấy trên [Bug Tracker](https://bugs.mojang.com/projects/MC/issues) đều có thể được sửa bằng Debugify. Một vài trong số đó có thể ảnh hượng tới hiệu năng của game.
+Debugify là mod chuyên cho sửa lỗi. Hầu hết các lỗi khó chịu có thể tìm thấy trên [Bug Tracker](https://bugs.mojang.com/projects/MC/issues) đều có thể được sửa bằng Debugify. Một vài trong số đó có thể ảnh hưởng tới hiệu năng của game.
 
 **NOTE:** Cũng như Dynamic FPS không nhất thiết phải cài Cloth Config API, Debugify cũng không cần phải cài YetAnotherConfigLib (đm tên dài thế) để hoạt động, song nếu bạn muốn kiểm soát các tuỳ chọn thì cần phải cài.
 ***
