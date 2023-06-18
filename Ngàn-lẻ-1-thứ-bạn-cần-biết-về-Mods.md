@@ -51,4 +51,4 @@ Legacy Launcher cũng hỗ trợ cài Mod Loader cực kì đơn giản. Tại p
 
 ![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/a46df641-5f42-4913-a279-2a72b7263582)
 
-Tìm kiếm từ `Forge` cùng số phiên bản bạn muốn chơi. Trường hợp bạn không tìm thấy (thường là vì Forge chưa update / Snapshot không hỗ trợ), bạn có thể cài đặt Forge Loader bằng tay (đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods/11-c%C3%A0i-%C4%91%E1%BA%B7t-cho-official-launcher--nh%E1%BB%AFng-launcher-kh%C3%B4ng-t%E1%BB%B1-c%C3%A0i-mod-loader))
+Tìm kiếm từ `Forge` cùng số phiên bản bạn muốn chơi. Trường hợp bạn không tìm thấy (thường là vì Forge chưa update / Snapshot không hỗ trợ), bạn có thể cài đặt Forge Loader bằng tay (đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods#11-c%C3%A0i-%C4%91%E1%BA%B7t-cho-official-launcher--nh%E1%BB%AFng-launcher-kh%C3%B4ng-t%E1%BB%B1-c%C3%A0i-mod-loader))
