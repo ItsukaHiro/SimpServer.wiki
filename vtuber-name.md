@@ -6,6 +6,10 @@
 
 ### **hướng dẫn lệnh**
 cấu trúc: **/skin set <tên>**
+- hãy thay phần "<tên>" bằng tên của 1 tài khoản chính chủ từ mojang, khi đó skin của tài khoản đó sẽ áp dụng lên bạn
+- nếu muốn đặt skin vtuber hãy lướt tiếp xuống dưới
+***
+
 
 
  
