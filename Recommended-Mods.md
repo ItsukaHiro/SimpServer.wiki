@@ -13,7 +13,7 @@ Uh thì... tại tôi dùng Fabric và nó chạy tốt hơn :V
 - vesion: 1.2.5 -> NEWEST
 
 đây là sự lựa chọn **basic (cơ bản)** nhất nếu bạn muốn game chạy mượt hơn và không lằng nhằng như những cái khác, bạn chỉ cần chọn phiên bản có đi kèm chữ "**optifine** <số phiên bản>" là có thể sử dụng, **nhưng** từ sau phiên bản 1.17 trở đi nó đã quá tệ về mặt tối ưu và giảm lag game dẫn đến fps game không ổn định được quá lâu nhất là với máy yếu và có thể gây **crash (văng)** game
-- tất nhiên sự lựa chọn là nằm ở bạn, không phải lão ItsukaHiro :v
+- tất nhiên sự lựa chọn là nằm ở bạn, không phải lão ItsukaHiro :v nên nếu thích đơn giản và tự tin máy đủ khỏe thì bạn vẫn có thể dùng theo ý muốn
 ***
 
 # [Sodium](https://modrinth.com/mod/sodium)
