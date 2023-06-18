@@ -1,14 +1,15 @@
 Đây là list những Mods khuyên dùng. Anh em có thể tham khảo và quay lại sau để xem có con hàng được cập nhật không.
 ***
 
-### NOTE_1: NO OPTIFINE!!!
-Có thể bạn đã biết về Optifine, song tôi sẽ không nói nó ở đây do đây là một mod close-source (đại khái là trừ thằng phát triển thì bạn không thể biết trong cái mod đó có gì). Điều này khiến cho rất nhiều mods sau này không thể chạy cùng với Optifine được.
+### NOTE_1: Đây chủ yếu là các mod giúp tối ưu hiệu năng game và sẽ đỡ lag hơn 
 
 ### NOTE_2: FabricAPI
 Hầu hết các mod của Fabric đều cần FabricAPI để chạy (thực ra cũng là cái cần cái không, cứ cài cho chắc). Tải tại [đây](https://modrinth.com/mod/fabric-api).
 
 ### NOTE_3: SAO NHIỀU FABRIC THẾ!?
-Uh thì... tại tôi dùng Fabric mà :V
+Uh thì... tại tôi dùng Fabric và nó chạy tốt hơn :V
+***
+
 ***
 
 # [Sodium](https://modrinth.com/mod/sodium)
