@@ -6,8 +6,7 @@ Uh thì... tuy server có chơi súng đấy, cơ mà đây vẫn chỉ là Mine
 - Bắn: Chuột phải (Đặt block)
 - Nhắm/Aim: Chuột trái (Phá block)
 - Thay đạn/Reload: Q (Thả item)
-- Để đổi mode bắn (Single, Burst, Auto): Double-Sneak (Shift 2 lần liên tục)
-- **chức năng đổi mode bắn chỉ áp dụng cho FN FAL và FAMAS**
+- Để đổi mode bắn (Single, Burst, Auto): Double-Sneak (Shift 2 lần liên tục) [**NOTE:** Hiện chỉ của FN FAL (2 mode) và FAMAS (3 mode) là sử dụng tính năng đổi mode bắn].
 
 *Uh xin lỗi bọn tôi cũng chịu không cho nút về như game bắn súng được. Tôi cũng là dân chơi FPS nên hiểu chứ :(((
 ***
@@ -36,5 +35,5 @@ Uh thì để mô phỏng lại cơ chế súng ngoài đời và một số gam
 - Nhớ vụ nút Q để reload không? Bạn sẽ hỏi là làm sao để thả súng? Uh thì... Mở kho đồ lên và vứt nó ra bằng tay :V
 - Đây không phải là Free Fire, súng không thể sơn và tăng DMG (Thực ra là sơn được nhưng đội Design đang bận rồi =)). Và dĩ nhiên là súng không thể phù phép (Imagine thằng nào đó nghĩ rằng súng có thể dùng Infinity :V).
 - RPG-7 (uh server có khẩu đó) là khẩu mà **ĐỪNG BAO GIỜ** nghĩ tới vụ Rocket Jump. Đứng đủ gần đã bay màu rồi chứ đứng nói tới bắn xuống chân.
-- Desert Eagle là khẩu súng **DUY NHẤT** có thể bắn bình thường khi có item bất kì ở tay phụ, có điều bạn sẽ **KHÔNG THỂ** ngắm bắn khi có item khác bên tay phụ
-- bạn **KHÔNG THỂ** gây sát thương cận chiến bằng súng
+- Desert Eagle là khẩu súng **DUY NHẤT** có thể bắn bình thường khi có item bất kì ở tay phụ, có điều bạn sẽ **KHÔNG THỂ** ngắm bắn khi có item khác bên tay phụ.
+- Bạn **KHÔNG THỂ** gây sát thương cận chiến bằng súng
