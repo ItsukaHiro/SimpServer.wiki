@@ -91,6 +91,6 @@ Nếu mà bạn không chỉ muốn cài đặt Java để chơi Minecraft, mà 
 
 *NOTE_1: Nếu bạn muốn cài mods, chỉ cần thực hiện những việc sau khi launcher bạn sử dụng không tự động cài mod loader mà phải cài bằng tay. Nếu launcher của bạn hỗ trợ cài đặt mod loader tự động, bạn có thể bỏ qua phần này.*
 
-*NOTE_2: Để tiện lơi nhất, bạn có thể cài đặt thêm [Temurin](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#21-adoptium-eclipse-temurin) hoặc [Azul Zulu](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#22-azul-zulu) bản JDK (khi muốn phát triển apps) hoặc JRE (khi chỉ cần chạy file.jar). Khi đó bạn cũng có thể skip qua toàn bộ phần bên dưới.*
+*NOTE_2: Để tiện lợi nhất, bạn có thể cài đặt thêm [Temurin](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#21-adoptium-eclipse-temurin) hoặc [Azul Zulu](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#22-azul-zulu) bản JDK (khi muốn phát triển apps) hoặc JRE (khi chỉ cần chạy file.jar). Khi đó bạn cũng có thể skip qua toàn bộ phần bên dưới.*
 
 *NOTE_3: Vốn định viết hướng dẫn chi tiết, cơ mà nó lỗi vcl nên là anh em đọc **NOTE_2** nha.*
