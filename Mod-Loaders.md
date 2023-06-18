@@ -3,7 +3,7 @@ Minecraft thông thường không hỗ trợ mods (uh thì chả mấy game cho 
 Hiện nay có khá nhiều những mod loader khác nhau, nổi tiếng nhất là Forge và Fabric. Ngoài ra còn một cài mod loader khác như Quilt, LiteLoader, Raft,... tuy vậy số lượng mods hỗ trợ chúng không nhiều bằng Forge và Fabric.
 
 ## 1. [Forge](https://files.minecraftforge.net/)
-Forge là một mod loader có tuổi đời cũng gần ngang với Minecraft luôn rồi. Nó được phát triển từ những ngày đầu khi mà cộng đồng Minecraft vẫn chỉ rơi đâu đó vài ngàn người. Có thể bạn không biết nhưng Forge được chính một nhân viên của Mojang phát triển, và cũng chính nhờ Forge mà Mod Minecraft trở nên bùng nổ, do nó đã giúp đơn giản hoá công việc cho các modder đi rất nhiều, tới mức hồi đó mọi người vẫn thường đùa là "Ai cũng có tạo một bản mod của riêng mình." - Thực ra giờ thì vẫn vậy thôi, thích và muốn thì tự tải phần mềm lập trình về code cũng được.
+Forge là một mod loader có tuổi đời cũng gần ngang với Minecraft luôn rồi. Nó được phát triển từ những ngày đầu khi mà cộng đồng Minecraft vẫn chỉ rơi đâu đó vài ngàn người. Có thể bạn không biết nhưng Forge được chính một nhân viên của Mojang phát triển, và cũng chính nhờ Forge mà Mod Minecraft trở nên bùng nổ, do nó đã giúp đơn giản hoá công việc cho các modder đi rất nhiều, tới mức hồi đó mọi người vẫn thường đùa là "Ai cũng có thể tạo một bản mod của riêng mình." - Thực ra giờ thì vẫn vậy thôi, thích và muốn thì tự tải phần mềm lập trình về code cũng được.
 ***
 
 ### 1.1. Cài đặt cho Official Launcher / Những Launcher không tự cài Mod Loader
