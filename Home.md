@@ -8,5 +8,5 @@ Address: Hidden
 - Những mods nên cài
 - [Lưu ý khi sử dụng súng.](https://github.com/ItsukaHiro/SimpServer/wiki/L%C6%B0u-%C3%BD-khi-s%E1%BB%AD-d%E1%BB%A5ng-s%C3%BAng-trong-Server)
 - công thức chế tạo item
-- tên minecraft của vtuber **ấn vào đây nếu bạn muốn sử dụng skin của oshi trong server**
+- name acc minecraft của các vtuber **ấn vào đây nếu bạn muốn sử dụng skin của oshi trong server**
 - [Lưu ý **DÀNH RIÊNG CHO NGƯỜI CHƠI MINECRAFT BE/PE**](https://github.com/ItsukaHiro/SimpServer/wiki/Bedrock-Edition---Pocket-Edition----Warning)
