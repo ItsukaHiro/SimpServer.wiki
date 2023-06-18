@@ -36,4 +36,4 @@ Uh thì để mô phỏng lại cơ chế súng ngoài đời và một số gam
 - Đây không phải là Free Fire, súng không thể sơn và tăng DMG (Thực ra là sơn được nhưng đội Design đang bận rồi =)). Và dĩ nhiên là súng không thể phù phép (Imagine thằng nào đó nghĩ rằng súng có thể dùng Infinity :V).
 - RPG-7 (uh server có khẩu đó) là khẩu mà **ĐỪNG BAO GIỜ** nghĩ tới vụ Rocket Jump. Đứng đủ gần đã bay màu rồi chứ đứng nói tới bắn xuống chân.
 - Desert Eagle là khẩu súng **DUY NHẤT** có thể bắn bình thường khi có item bất kì ở tay phụ, có điều bạn sẽ **KHÔNG THỂ** ngắm bắn khi có item khác bên tay phụ.
-- Bạn **KHÔNG THỂ** gây sát thương cận chiến bằng súng
+- Bạn **KHÔNG THỂ** gây sát thương cận chiến bằng súng.
