@@ -53,7 +53,7 @@ Là một mod loader được sinh ra cho những phiên bản từ 1.14 đổ l
 ***
 
 ### 2.1. Cài đặt cho Official Launcher / Những Launcher không tự cài Mod Loader
-Để cài được Fabric Launcher, bạn không cần phải cài Java riêng vì file của nó là file.exe, có thể chạy trực tiếp chỉ bằng cách double-click.
+Để cài được Fabric Launcher, bạn không cần phải cài Java riêng vì file của nó là file.exe, có thể chạy trực tiếp chỉ bằng cách double-click vào nó.
 
 ![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/4d4bbea1-9337-40c6-b05d-71c96a4090d4)
 
