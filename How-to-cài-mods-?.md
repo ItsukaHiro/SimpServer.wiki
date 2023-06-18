@@ -28,7 +28,7 @@ Những mod bạn tải về sẽ là những file.jar. Việc của bạn là t
 Tạo một thư mục tên `mods` (có rồi thì thôi) rồi ném tất cả mods bạn đã tải về vào trong đó. Việc còn lại là bật game lên (nhớ là đúng instance đã cài đặt mod loader đấy)
 
 ### NOTE: Prism Launcher / Những launcher tương tự
-Một vài lại Launcher (trong đó có Prism) cho phép bạn tải và cài đặt mods trực tiếp ngay trong launcher. Và với việc tách riêng thư mục của từng instance, mỗi instance bạn có thể cài các mod khác nhau mà không sợ phải xoá mod này tải mod kia như những launcher thông thường.
+Một vài Launcher (trong đó có Prism) cho phép bạn tải và cài đặt mods trực tiếp ngay trong launcher. Và với việc tách riêng thư mục của từng instance, mỗi instance bạn có thể cài các mod khác nhau mà không sợ phải xoá mod này tải mod kia như những launcher thông thường.
 
 Để tải / cài mod trong Prism, right-click vào instance đã cài mod loader và chọn `Edit`:
 
