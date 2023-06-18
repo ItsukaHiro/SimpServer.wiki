@@ -1,5 +1,3 @@
-(Draft)
-
 Mods - Thứ có thể nói là đã giữ cho Minecraft sống suốt 10 năm qua. Không thể phủ nhận rằng cộng đồng modder (những người làm ra mods) của Minecraft cực kì đông, số lượng các bản mod được tung ra mỗi tháng có thể lên tới hàng nghìn bản mods khác nhau. Có những mod sẽ biến Minecraft của anh em trở thành một tựa game hoàn toàn khác, hoặc đôi khi lại cực đơn giản: giúp game anh em mượt hơn.
 
 Song, không phải ai cũng biết cách làm thế nào để cài mods. Vậy nên bài viết này được viết để hướng dẫn anh em cách cài đặt mods. Cùng như những mods anh em nên sử dụng.
@@ -73,3 +71,6 @@ Cơ bản cách cài đặt Fabric Loader với Prism Launcher chả khác quái
 Vẫn là đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods#13-%C4%91%E1%BB%91i-v%E1%BB%9Bi-legacy-launcher-ho%E1%BA%B7c-c%C3%A1i-launcher-t%C6%B0%C6%A1ng-t%E1%BB%B1) và *cứ chỗ nào có chữ "Forge" thì thay bằng chữ "Fabric"*, vậy là xong.
 
 Tất nhiên nếu bạn không tìm thấy phiên bản hỗ trợ thì bạn sẽ phải cài nó bằng tay, đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods#21-c%C3%A0i-%C4%91%E1%BA%B7t-cho-official-launcher--nh%E1%BB%AFng-launcher-kh%C3%B4ng-t%E1%BB%B1-c%C3%A0i-mod-loader).
+
+## 3. Những Mod Loader khác
+Các mod loader khác cơ bản sẽ có cách cài đặt tương tự Forge và Fabric. Bạn chỉ cần google là có.
