@@ -40,4 +40,4 @@ Ngoài ra, bạn cũng có thể cài đặt các mods tải từ nơi khác ch�
 
 ## 5. Recommended Mods
 
-Những mod mà người viết recommend bạn nên cài được list tại đây (đang update).
+Những mod mà người viết recommend bạn nên cài được list tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Recommended-Mods) (Vẫn đang update).
