@@ -14,7 +14,7 @@ Uh thì... tuy server có chơi súng đấy, cơ mà đây vẫn chỉ là Mine
 
 ## **Di chuyển & Cách bắn**
 
-Uh thì để mô phỏng lại cơ chế súng ngoài đời và một số game (trong đó có CS =))) thì bọn tôi thiết lập những thứ sau:
+Uh thì để mô phỏng lại cơ chế súng ngoài đời và một số game (trong đó có CS =))) thì bọn tôi thiết lập những thứ sau: ~~thật ra là nó thế sẵn~~
 - Bạn **CÓ THỂ** vừa di chuyển vừa bắn nhưng KHÔNG THỂ **VỪA CHẠY VỪA BẮN**.
 - Mỗi khi cầm súng lên hoặc aim (nhắm / bật tâm) thì sẽ có một khoảng delay nhỏ trước khi bạn có thể bóp cò súng.
 - Súng không thể sử dụng ở dưới nước (tôi không biết bro định làm gì nhưng đừng làm vậy, nhất là ngoài đời, thủng màng nhĩ đấy)
