@@ -1,3 +1,11 @@
 # **Hướng dẫn đặt skin vtuber trong server**
 
-## :V
+## **đầu tiên bạn cần hiểu cách mà setskin hoạt động**
+- setskin sẽ lấy dữ liệu skin thông qua dữ liệu của mojang để áp dụng skin của tài khoản đã chọn lên bản thân người nhập lệnh
+- setskin **CHỈ CÓ THỂ** áp dụng skin bằng các tài khoản chính chủ từ mojang, các tài khoản crack sẽ không set được skin
+
+### **hướng dẫn lệnh**
+cấu trúc: **/skin set <tên>**
+
+
+ 
