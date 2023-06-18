@@ -52,3 +52,19 @@ Legacy Launcher cũng hỗ trợ cài Mod Loader cực kì đơn giản. Tại p
 ![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/a46df641-5f42-4913-a279-2a72b7263582)
 
 Tìm kiếm từ `Forge` cùng số phiên bản bạn muốn chơi. Trường hợp bạn không tìm thấy (thường là vì Forge chưa update / Snapshot không hỗ trợ), bạn có thể cài đặt Forge Loader bằng tay (đọc tại [đây](https://github.com/ItsukaHiro/SimpServer/wiki/Ng%C3%A0n-l%E1%BA%BB-1-th%E1%BB%A9-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt-v%E1%BB%81-Mods#11-c%C3%A0i-%C4%91%E1%BA%B7t-cho-official-launcher--nh%E1%BB%AFng-launcher-kh%C3%B4ng-t%E1%BB%B1-c%C3%A0i-mod-loader))
+***
+
+## 2. [Fabric Loader](https://fabricmc.net/use/installer/)
+Là một mod loader được sinh ra cho những phiên bản từ 1.14 đổ lên, Fabric có một lợi thế không thể chối cãi khi so sánh với Forge đó là nó nhẹ hơn khá nhiều (Forge thường load game lâu hơn so với Fabric). Ngoài cũng vì việc nó open-source nên càng ngày càng có nhiều mods được hỗ trợ (tôi sẽ nói thêm lý do vì sao nó được ưu thích ở đoạn Những mods bạn nên cài).
+
+### 2.1. Cài đặt cho Official Launcher / Những Launcher không tự cài Mod Loader
+Để cài được Fabric Launcher, bạn không cần phải cài Java riêng vì file của nó là file.exe, có thể chạy trực tiếp chỉ bằng cách double-click.
+
+![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/4d4bbea1-9337-40c6-b05d-71c96a4090d4)
+
+Bây giờ hãy chọn `Minecraft Version`, `Loader Version` (thường là cái số to nhất =)) và Location (thư mục cài đặt Minecraft). Cuối cùng bấm `Install` rồi đợi nó cài xong là được.
+
+Sau khi cài đặt xong, hãy vào Launcher và tìm tới instance có tên Fabric (biểu tượng là cái bản vẽ banner trong Minecraft) rồi mở lên thôi.
+
+### 2.2. Đối với Prism Launcher (hoặc các fork của Multi Launcher)
+Cơ bản cách cài đặt Fabric Loader với Prism Launcher chả khác quái vì việc bạn cài Forge Loader cả. Cứ đọc tại 
