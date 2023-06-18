@@ -11,7 +11,7 @@ Forge là một mod loader có tuổi đời cũng gần ngang với Minecraft l
 
 *`Note_1`: GraalVM EE hiện chỉ nên được dùng cho việc chạy Minecraft. Để cài mods, hãy cài đặt 2 phiên bản Java còn lại.*
 
-*`Note_2`: Kể cả khi bạn dùng Official Launcher, để có thể cài mods bạn vẫn phải cài đặt Java riêng.*
+*`Note_2`: Kể cả khi bạn dùng Official Launcher, để có thể Forge Loader bạn vẫn phải cài đặt Java riêng.*
 
 Sau đó truy cập link phía trên, download theo phiên bản Minecraft của anh em và chạy file.jar vừa tải về.
 
