@@ -25,6 +25,7 @@ lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để b�
 - Ceres Fauna: faunaceres
 - Nanashi Mumei: nana_mumei
 - Hakos Baelz: whatabae
+- Ouro Kronii: ourkronii
 
 
 
