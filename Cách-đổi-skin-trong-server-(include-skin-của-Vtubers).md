@@ -26,10 +26,10 @@
 - AZKi: `AZKi_`
 
 ### JP Gen 1:
-- Yozora Mel:
-- Natsuiro Matsuri:
-- Akai Haato:
-- Aki Rosenthal:
+- Yozora Mel: `Yozora_Mel_`
+- Natsuiro Matsuri: `natsuiromatsuri`
+- Akai Haato: `AkaiHaato`
+- Aki Rosenthal: `akirosenthal`
 
 ### JP Gen 2:
 - Minato Aqua:
