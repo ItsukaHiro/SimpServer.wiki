@@ -3,6 +3,7 @@
 ## **đầu tiên bạn cần hiểu cách mà setskin hoạt động**
 - setskin sẽ lấy dữ liệu skin thông qua dữ liệu của mojang để áp dụng skin của tài khoản đã chọn lên bản thân người nhập lệnh
 - setskin **CHỈ CÓ THỂ** áp dụng skin bằng các tài khoản chính chủ từ mojang, các tài khoản crack sẽ không set được skin
+- nếu bạn thắc mắc tại sao có acc tlauncher mà lại không thể setskin trên đó thì hãy nhớ: **ACC TLAUNCHER LÀ ACC CRACK, KHÔNG PHẢI ACC CHÍNH CHỦ TỪ MOJANG**
 
 ### **hướng dẫn lệnh**
 cấu trúc: **/skin set <tên>**
