@@ -21,5 +21,8 @@ lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để b�
 - Watson Amelia: amwatson
 - Ninomae Ina'nis: NinoIna
 
+### Council:
+
+
 
  
