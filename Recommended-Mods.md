@@ -134,7 +134,7 @@ Optifine có lẽ là mod nổi tiếng nhất trong cộng đồng Minecraft. �
 
 **SONG**, tôi không khuyến khích anh em sử dụng Optifine (nhất là khi anh em đang chơi ở các phiên bản từ 1.16 đổ lên) vì Optifine (hiện tại) có hiệu năng khá tệ trong việc giảm lag, hiệu năng chỉ rơi khoảng 120~130% so với khi không dùng.
 
-Chưa kể, Optifine hiện là một project close-source (tức là trừ mấy thằng phát triển thì không ai biết bên trong nó có gì). Điều này dẫn tới việc các mod sau này **RẤT KHÓ ĐỂ DÙNG CHUNG VỚI OPTIFINE** vì các modder không thể biết chính xác những đoạn code của họ có xung đột với Optifine hay không. Đó là chưa kể tới việc close-source tiềm ẩn nguy cơ chứa mã độc (dù chưa ghi nhận bằng chứng nào).
+Chưa kể, Optifine hiện là một project close-source (tức là trừ mấy thằng phát triển thì không ai biết bên trong nó có gì). Điều này dẫn tới việc các mod sau này **RẤT KHÓ ĐỂ DÙNG CHUNG VỚI OPTIFINE** vì các modder không thể biết chính xác những đoạn code của họ có xung đột với Optifine hay không (và khi đã xung đột thì chỉ có crash game thôi). Đó là chưa kể tới việc close-source tiềm ẩn nguy cơ chứa mã độc (dù chưa ghi nhận bằng chứng nào).
 
 Chỉ có vài trường hợp sau (mà tôi nghĩ) bạn nên dùng Optifine:
 - 1. Bạn đang chơi ở những phiên bản Legacy, khi mà Sodium, Starlight hay Fabric vẫn chưa được phát triển thì không có một mod giảm lag nào khác hiệu quả bằng Optifine.
