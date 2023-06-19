@@ -49,7 +49,7 @@
 - Shiranui Flare:
 - Shirogane Noel:
 - Houshou Marine:
-- Uruha Rushia:
+- Uruha Rushia: `uruharushia`
 
 ### JP Gen 4 (HoloForce):
 - Amane Kanata:
