@@ -1,19 +1,14 @@
 Đây là list những Mods khuyên dùng. Anh em có thể tham khảo và quay lại sau để xem có con hàng được cập nhật không.
 ***
 
-### NOTE_1: Đây chủ yếu là các mod giúp tối ưu hiệu năng game và sẽ đỡ lag hơn 
-
-### NOTE_2: FabricAPI
+### NOTE_1: FabricAPI
 Hầu hết các mod của Fabric đều cần FabricAPI để chạy (thực ra cũng là cái cần cái không, cứ cài cho chắc). Tải tại [đây](https://modrinth.com/mod/fabric-api).
 
-### NOTE_3: SAO NHIỀU FABRIC THẾ!?
+### NOTE_2: SAO NHIỀU FABRIC THẾ!?
 Uh thì... tại tôi dùng Fabric và nó chạy tốt hơn :V
-***
-# OPTIFINE (tôi không để link tải vì nó đã nằm sẵn trong các launcher)
-- vesion: 1.2.5 -> NEWEST
 
-đây là sự lựa chọn **basic (cơ bản)** nhất nếu bạn muốn game chạy mượt hơn và không lằng nhằng như những cái khác, bạn chỉ cần chọn phiên bản có đi kèm chữ "**optifine** <số phiên bản>" là có thể sử dụng, **nhưng** từ sau phiên bản 1.17 trở đi nó đã quá tệ về mặt tối ưu và giảm lag game dẫn đến fps game không ổn định được quá lâu nhất là với máy yếu và có thể gây **crash (văng)** game
-- tất nhiên sự lựa chọn là nằm ở bạn, không phải lão ItsukaHiro :v nên nếu thích đơn giản và tự tin máy đủ khỏe thì bạn vẫn có thể dùng theo ý muốn
+### NOTE_3: ABOUT OPTIFINE:
+Nếu bạn muốn dùng Optifine, trước hết hãy kéo thằng xuống dưới đáy của bài này. Sẽ có vài điều mà tôi nghĩ bạn cần biết trước khi quyết định tải/cài/sử dụng Optifine.
 ***
 
 # [Sodium](https://modrinth.com/mod/sodium)
@@ -130,3 +125,20 @@ Một mod voicechat với rất nhiều tính năng hay ho (ngon nhất là ch�
 
 Một mod cực kì hữu dụng cho những anh em não cá vàng: Cho anh em biết công thức craft của các item trong game (hình như có support cả công thức custom nữa thì phải).
 ***
+
+# Mục riêng về Optifine:
+
+Optifine có lẽ là mod nổi tiếng nhất trong cộng đồng Minecraft. Đây là sự lựa chọn (kinda) **basic nhất** nếu bạn chỉ muốn game chạy mượt hơn và không lằng nhằng như những cái khác.
+
+Để cài đặt, bạn chỉ cần chọn phiên bản có đi kèm chữ "**Optifine** <số phiên bản>" là có thể sử dụng (Áp dụng cho hầu hết các launcher bên thứ 3, Official Launcher vẫn phải cài tay).
+
+**SONG**, tôi không khuyến khích anh em sử dụng Optifine (nhất là khi anh em đang ơi ở các phiên bản từ 1.16 đổ lên) vì Optifine (hiện tại) có hiệu năng khá tệ trong việc giảm lag, hiệu năng chỉ rơi khoảng 120~130% so với khi không dùng.
+
+Chưa kể, Optifine hiện là một project close-source (tức là trừ mấy thằng phát triển thì không ai biết bên trong nó có gì). Điều này dẫn tới việc các mod sau này **RẤT KHÓ ĐỂ DÙNG CHUNG VỚI OPTIFINE** vì các modder không thể biết chính xác những đoạn code của họ có xung đột với Optifine hay không. Đó là chưa kể tới việc close-source tiềm ẩn nguy cơ chứa mã độc (dù chưa ghi nhận bằng chứng nào).
+
+Chỉ có vài trường hợp sau (mà tôi nghĩ) bạn nên dùng Optifine:
+- 1. Bạn đang chơi ở những phiên bản Legacy, khi mà Sodium, Starlight hay Fabric vẫn chưa được phát triển thì không có một mod giảm lag nào khác hiệu quả bằng Optifine.
+- 2. Bạn không cần cài **BẤT CỨ** một mod nào khác và chỉ muốn cải thiện hiệu năng game lên phần nào đó. Lúc này thì Optifine *có thể nói* là một giải pháp khá là universal.
+- 3. Bạn muốn sử dụng shader / các resource pack phức tạp và không muốn ngồi mò xem mod nào giúp bạn làm vậy.
+
+Ngoài ra thì tôi vẫn khuyên là không nên dùng Optifine mà hãy ngó lên những mod bên trên.
