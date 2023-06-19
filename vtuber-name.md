@@ -1,35 +1,113 @@
-# **Hướng dẫn đặt skin vtuber trong server**
+## HOW TF `/skin` WORK ?
+- Trong server, bạn có thể sử dụng lệnh `/skin` để thay đổi skin. Lưu ý là chỉ áp dụng trong server.
+- Cơ chế hoạt động đó là Plugin sẽ lấy data về skin của một player nào đó trên server lưu trũ skin của Minecraft. Sau đó plugin sẽ import skin đó ngược về server của ta.
+- Có 2 lệnh chính: `/skin <name>` và `/skin url <url>`.
+- Nếu bạn thấy một ai đó dùng TLauncher (hoặc bất cứ launcher crack nào mà không dùng Microsoft Account / Mojang Account) và muốn lấy skin của họ thì ***BẠN PHẢI BIẾT CHÍNH XÁC URL SKIN CỦA NGƯỜI ĐÓ*** do họ đang chơi Minecraft crack, server lưu trữ skin chính chủ không hề có data của họ.
+- Điều đó có nghĩa là `/skin <name>` chỉ có thể dùng để đổi sang skin của một người chơi ***ĐÃ MUA GAME & ĐANG DÙNG MICROSOFT/MOJANG ACCOUNT***.
 
-## **đầu tiên bạn cần hiểu cách mà setskin hoạt động**
-- setskin sẽ lấy dữ liệu skin thông qua dữ liệu của mojang để áp dụng skin của tài khoản đã chọn lên bản thân người nhập lệnh
-- setskin **CHỈ CÓ THỂ** áp dụng skin bằng các tài khoản chính chủ từ mojang, các tài khoản crack sẽ không set được skin
-- nếu bạn thắc mắc tại sao có acc tlauncher mà lại không thể setskin trên đó thì hãy nhớ: **ACC TLAUNCHER LÀ ACC CRACK, KHÔNG PHẢI ACC CHÍNH CHỦ TỪ MOJANG**
 
-### **hướng dẫn lệnh**
-cấu trúc: **/skin set <tên>**
-- hãy thay phần "<tên>" bằng tên của 1 tài khoản chính chủ từ mojang, khi đó skin của tài khoản đó sẽ áp dụng lên bạn
-- nếu muốn đặt skin vtuber hãy lướt tiếp xuống dưới
+### **Hướng dẫn dùng lệnh**
+- Với `/skin <name>`: Hãy thay phần `<name>` bằng tên của 1 tài khoản Microsoft/Mojang chính chủ, khi đó skin của tài khoản đó sẽ áp dụng lên bạn. Bạn muốn đổi sang skin oshi/waifu của bạn trong Hololive? Kéo xuống, bọn tôi đã (và đang) list tên account của họ.
+- Với `/skin url <url>`: Thay `<url>` bằng link dẫn tới file skin mà bạn muốn đổi.
+
 ***
-# **tên các tài khoản của vtuber:**
-lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để bạn biết tên acc đó là của ai
+# **Tên các tài khoản của Vtuber (hiện tại là mới có Hololive):**
+**LƯU Ý**: Bên trái là tên Vtuber, bên phải là tên tài khoản của họ (tên tài khoản được dùng cho `/skin <name>` - Không dùng tên Vtuber).
+***
 
-## **Hololive**
-### Myth:
-- GawrGura: GaaoGura
-- Mori Calliope: moricalliopeEN
-- Takanashi Kiara: Kiara_HOLOEN
-- Watson Amelia: amwatson
-- Ninomae Ina'nis: NinoIna
+## **1. Hololive JP**
+***
 
-### Council:
-- Ceres Fauna: faunaceres
-- Nanashi Mumei: nana_mumei
-- Hakos Baelz: whatabae
-- Ouro Kronii: ourkronii
+### JP Gen 0:
+- Tokino Sora:
+- Roboco-san:
+- Sakura Miko:
+- Hoshimachi Suisei:
+- AZKi:
 
-### Hope:
-- IRyS: IRySuperGlue
+### JP Gen 1:
+- Yozora Mel:
+- Natsuiro Matsuri:
+- Akai Haato:
+- Aki Rosenthal:
 
+### JP Gen 2:
+- Minato Aqua:
+- Murasaki Shion:
+- Nakiri Ayame:
+- Yuzuki Choco:
+- Oozora Subaru:
 
+### GAMERS:
+- Shirakami Fubuki:
+- Ookami Mio:
+- Nekomata Okayu:
+- Inugami Korone:
 
+### JP Gen 3 (Hololive Fantasy):
+- Usada Pekora:
+- Shiranui Flare:
+- Shirogane Noel:
+- Houshou Marine:
+- Uruha Rushia:
+
+### JP Gen 4 (HoloForce):
+- Amane Kanata:
+- Tsunomaki Watame:
+- Tokoyami Towa:
+- Himemori Luna:
+- Kiryu Coco:
+
+### JP Gen 5 (NePoLaBo):
+- Yukihana Lamy:
+- Momosuzu Nene:
+- Shishiro Botan:
+- Omaru Polka:
+
+### JP Gen 6 (HoloX):
+- La+ Darkness:
+- Takane Lui:
+- Hakui Koyori:
+- Sakamata Chloe:
+- Kazama Iroha:
+***
+
+## **2. Hololive ID**
+***
+
+### ID GEN 1 (AREA 15):
+- Ayunda Risu:
+- Moona Hoshinova:
+- Airano Iofifteen:
+
+### ID GEN 2 (Holoro):
+- Kureiji Ollie:
+- Anya Melfissa:
+- Pavolia Reine:
+
+### ID GEN 3 (Holoh3ro):
+- Vestia Zeta:
+- Kaela Kovalskia:
+- Kobo Kanaeru:
+***
+
+## **3. Hololive EN**
+***
+
+### EN GEN 1 (Myth):
+- GawrGura: `GaaoGura`
+- Mori Calliope: `moricalliopeEN`
+- Takanashi Kiara: `Kiara_HOLOEN`
+- Watson Amelia: `amwatson`
+- Ninomae Ina'nis: `NinoIna`
+
+### Project HOPE:
+- IRyS: `IRySuperGlue`
+
+### EN GEN 2 (Council):
+- Ceres Fauna: `faunaceres`
+- Nanashi Mumei: `nana_mumei`
+- Hakos Baelz: `whatabae`
+- Ouro Kronii: `ourkronii`
+***
  
