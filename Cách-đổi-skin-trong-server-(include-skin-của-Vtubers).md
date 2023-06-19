@@ -8,7 +8,7 @@
 
 ### **Hướng dẫn dùng lệnh**
 - Với `/skin <name>`: Hãy thay phần `<name>` bằng tên của 1 tài khoản Microsoft/Mojang chính chủ, khi đó skin của tài khoản đó sẽ áp dụng lên bạn. Bạn muốn đổi sang skin oshi/waifu của bạn trong Hololive? Kéo xuống, bọn tôi đã (và đang) list tên account của họ.
-- Với `/skin url <url>`: Thay `<url>` bằng link dẫn tới file skin mà bạn muốn đổi.
+- Với `/skin url <url> [steve|slim]`: Thay `<url>` bằng link dẫn tới file skin mà bạn muốn đổi. Phần `[steve|slim]` là không bắt buộc, bởi khi chỉ dùng `/skin url <url>` thì skin của bạn sẽ ở dạng Steve (tay to 4pixels), nếu bạn muốn dùng ở dạng Alex (tay nhỏ 3pixels) thì điền thêm `slim` vào cuối câu lệnh: `/skin url <url> slim`.
 
 ***
 # **Tên các tài khoản của Vtuber (hiện tại là mới có Hololive):**
