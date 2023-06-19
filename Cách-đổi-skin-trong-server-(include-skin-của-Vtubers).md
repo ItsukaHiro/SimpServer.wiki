@@ -19,11 +19,11 @@
 ***
 
 ### JP Gen 0:
-- Tokino Sora:
-- Roboco-san:
-- Sakura Miko:
-- Hoshimachi Suisei:
-- AZKi:
+- Tokino Sora: `tokinosorach`
+- Roboco-san: `robocosan`
+- Sakura Miko: `sakuramiko35`
+- Hoshimachi Suisei: `SUISEI_HOSHIMATI`
+- AZKi: `AZKi_`
 
 ### JP Gen 1:
 - Yozora Mel:
