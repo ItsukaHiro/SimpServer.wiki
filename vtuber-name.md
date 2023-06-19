@@ -22,6 +22,8 @@ lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để b�
 - Ninomae Ina'nis: NinoIna
 
 ### Council:
+- Ceres Fauna: faunaceres
+- Nanashi Mumei: nana_mumei
 
 
 
