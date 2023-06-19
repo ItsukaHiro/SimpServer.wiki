@@ -17,5 +17,6 @@ lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để b�
 - Mori Calliope: moricalliopeEN
 - Takanashi Kiara: Kiara_HOLOEN
 - Watson Amelia: amwatson
+- Ninomae Ina'nis: NinoIna
 
  
