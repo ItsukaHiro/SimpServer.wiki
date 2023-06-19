@@ -27,6 +27,9 @@ lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để b�
 - Hakos Baelz: whatabae
 - Ouro Kronii: ourkronii
 
+### Hope:
+- IRyS: IRySuperGlue
+
 
 
  
