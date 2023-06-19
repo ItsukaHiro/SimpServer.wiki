@@ -1,18 +1,18 @@
 ## HOW TF `/skin` WORK ?
 - Trong server, bạn có thể sử dụng lệnh `/skin` để thay đổi skin. Lưu ý là chỉ áp dụng trong server.
 - Cơ chế hoạt động đó là Plugin sẽ lấy data về skin của một player nào đó trên server lưu trũ skin của Minecraft. Sau đó plugin sẽ import skin đó ngược về server của ta.
-- Có 2 lệnh chính: `/skin <name>` và `/skin url <url>`.
+- Có 2 lệnh chính: `/skin set <name>` và `/skin url <url>`.
 - Nếu bạn thấy một ai đó dùng TLauncher (hoặc bất cứ launcher crack nào mà không dùng Microsoft Account / Mojang Account) và muốn lấy skin của họ thì ***BẠN PHẢI BIẾT CHÍNH XÁC URL SKIN CỦA NGƯỜI ĐÓ*** do họ đang chơi Minecraft crack, server lưu trữ skin chính chủ không hề có data của họ.
 - Điều đó có nghĩa là `/skin <name>` chỉ có thể dùng để đổi sang skin của một người chơi ***ĐÃ MUA GAME & ĐANG DÙNG MICROSOFT/MOJANG ACCOUNT***.
 
 
 ### **Hướng dẫn dùng lệnh**
-- Với `/skin <name>`: Hãy thay phần `<name>` bằng tên của 1 tài khoản Microsoft/Mojang chính chủ, khi đó skin của tài khoản đó sẽ áp dụng lên bạn. Bạn muốn đổi sang skin oshi/waifu của bạn trong Hololive? Kéo xuống, bọn tôi đã (và đang) list tên account của họ.
+- Với `/skin set <name>`: Hãy thay phần `<name>` bằng tên của 1 tài khoản Microsoft/Mojang chính chủ, khi đó skin của tài khoản đó sẽ áp dụng lên bạn. Bạn muốn đổi sang skin oshi/waifu của bạn trong Hololive? Kéo xuống, bọn tôi đã (và đang) list tên account của họ.
 - Với `/skin url <url> [steve|slim]`: Thay `<url>` bằng link dẫn tới file skin mà bạn muốn đổi. Phần `[steve|slim]` là không bắt buộc, bởi khi chỉ dùng `/skin url <url>` thì skin của bạn sẽ ở dạng Steve (tay to 4pixels), nếu bạn muốn dùng ở dạng Alex (tay nhỏ 3pixels) thì điền thêm `slim` vào cuối câu lệnh: `/skin url <url> slim`.
 
 ***
 # **Tên các tài khoản của Vtuber (hiện tại là mới có Hololive):**
-**LƯU Ý**: Bên trái là tên Vtuber, bên phải là tên tài khoản của họ (tên tài khoản được dùng cho `/skin <name>` - Không dùng tên Vtuber).
+**LƯU Ý**: Bên trái là tên Vtuber, bên phải là tên tài khoản của họ (tên tài khoản được dùng cho `/skin set <name>` - Không dùng tên Vtuber).
 ***
 
 ## **1. Hololive JP**
