@@ -13,8 +13,8 @@ cấu trúc: **/skin set <tên>**
 # **tên các tài khoản của vtuber:**
 lưu ý: phần bên phải là tên acc của vtuber đó, bên trái để bạn biết tên acc đó là của ai
 
-### **Hololive**
-# Myth:
+## **Hololive**
+### Myth:
 - GawrGura: GaaoGura
 - Mori Calliope: moricalliopeEN
 - Takanashi Kiara: Kiara_HOLOEN
