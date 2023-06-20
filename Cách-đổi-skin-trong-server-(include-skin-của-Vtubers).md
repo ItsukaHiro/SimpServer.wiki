@@ -45,10 +45,10 @@
 - Inugami Korone: `inugamikorone`
 
 ### JP Gen 3 (Hololive Fantasy):
-- Usada Pekora:
-- Shiranui Flare:
-- Shirogane Noel:
-- Houshou Marine:
+- Usada Pekora: `Usadapekora`
+- Shiranui Flare: `shiranuiflare`
+- Shirogane Noel: `shiroganenoel`
+- Houshou Marine: `houshou_marine`
 - Uruha Rushia: `uruharushia`
 
 ### JP Gen 4 (HoloForce):
