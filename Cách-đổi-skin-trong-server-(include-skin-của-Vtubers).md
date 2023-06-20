@@ -31,18 +31,18 @@
 - Akai Haato: `AkaiHaato`
 - Aki Rosenthal: `akirosenthal`
 
-### JP Gen 2:
-- Minato Aqua:
-- Murasaki Shion:
-- Nakiri Ayame:
-- Yuzuki Choco:
-- Oozora Subaru:
+### JP Gen 2: 
+- Minato Aqua: `minatoaqua`
+- Murasaki Shion: `murasakishion`
+- Nakiri Ayame: `nakiriayame`
+- Yuzuki Choco: `yuzukichoco`
+- Oozora Subaru: `oozorasubaru`
 
 ### GAMERS:
-- Shirakami Fubuki:
-- Ookami Mio:
-- Nekomata Okayu:
-- Inugami Korone:
+- Shirakami Fubuki: `shirakamifubuki`
+- Ookami Mio: `ookamimio`
+- Nekomata Okayu: `okayu_nekoneko`
+- Inugami Korone: `inugamikorone`
 
 ### JP Gen 3 (Hololive Fantasy):
 - Usada Pekora:
