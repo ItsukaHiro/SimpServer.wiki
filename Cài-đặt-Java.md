@@ -63,7 +63,7 @@ Nhìn quen không? Uh, các mục và cách chọn y hệt với [Temurin](https
 
 ![image](https://github.com/ItsukaHiro/Simping-Resource-Pack/assets/64533662/918e9e25-0ffd-4760-a1a7-f48d406f90df)
 
-Bạn cứ thấy cái nào có chữ GraalVM Enterprise + recommend số càng to càng tốt.
+Bạn cứ thấy cái nào có chữ GraalVM Enterprise thì tải, recommend số càng to càng tốt.
 
 Sau đó nhìn xuống bên dưới, chọn phiên bản anh em cần (Hệ điều hành hiện chỉ có Windows, Linux và MacOS, cơ mà có lẽ thế là đủ rồi :V)
 
