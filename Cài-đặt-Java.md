@@ -21,9 +21,9 @@ Phiên bản đúng của Java cho các phiên bản Minecraft:
 Tuy cùng là Java, song mỗi bên tham gia phát triển Java đều có những phiên bản riêng, với những sự tối ưu riêng cho từng mục đích. Vậy nên anh em hoàn toàn có thể... tải nhiều bản rồi về thử nghiệm =))
 
 Sau đây là những distribute mà tôi thường sử dụng:
-- Adoptium Eclipse Temurin.
-- Azul Zulu.
-- GraalVM Enterprise Edition (con hàng tôi thích nhất)
+- [Adoptium Eclipse Temurin](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#21-adoptium-eclipse-temurin).
+- [Azul Zulu](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#22-azul-zulu).
+- [GraalVM Enterprise Edition](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-Java#23-graalvm-enterprise-edition) - con hàng tôi thích nhất.
 ***
 
 ### **2.1. [Adoptium Eclipse Temurin](https://adoptium.net/temurin/releases/)**
@@ -78,6 +78,13 @@ Lúc này, nó sẽ yêu cầu bạn đăng nhập tài khoản Oracle. Hãy đ�
 **You may ask:** "Wait, sao mấy cái trên là JRE, mà sao GraalVM lại là JDK, lại còn nặng vcl nữa chứ? Gần 300MB lận?"
 
 **Answer:** Rất đơn giản - GraalVM không có JRE, chỉ có JDK. Song cả JDK và JRE đều có thể dùng để chạy Minecraft nên anh em chả có gì phải lo lắng cả. Lý do JDK nặng hơn JRE là vì nó bao gồm cả những file dùng cho việc phát triển apps trên nền Java. Biết sao được, dùng ké hàng cao cấp thì chấp nhận thôi, cũng đừng xoá file linh tinh, tin tôi đi, bạn sẽ không muốn phải lọ mọ đi tải lại file mới đâu.
+***
+
+### **2.4. Các bản Java khác.**
+Có một vài bản Java khác anh em có thể cân nhắc trong các trường hợp đặc biệt:
+- Intel's Clear Linux OpenJDK - Thực ra về mặt kĩ thuật thì code nó chả khác gì những OpenJDK khác, song nó lại được tốt ưu cho những CPU thế hệ mới (Linux-only).
+- Azul's Prime OpenJDK - Là một JDK có tốc độ cực tốt, nhưng lại gặp vấn đề tương thích với khá nhiều mods (gần nhau mods nào cũng bị) (Linux-only).
+- IBM's OpenJ9 - Con hàng này... nó hiệu suất so ra là thấp hơn nhũng con hàng khác, nhưng bù lại nó có khả năng chạy ổn định Minecraft ở mức RAM chỉ đâu đó khoảng một nửa so với bọn còn lại. Tất nhiên bù lại là CPU của anh em sẽ phải gồng cơ đít, hít cơ mông để gánh cái RAM kia.
 ***
 
 ## **3. Cài đặt Java từ file.zip**
