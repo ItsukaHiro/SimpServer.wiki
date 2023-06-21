@@ -20,7 +20,10 @@ Phiên bản đúng của Java cho các phiên bản Minecraft:
 
 Tuy cùng là Java, song mỗi bên tham gia phát triển Java đều có những phiên bản riêng, với những sự tối ưu riêng cho từng mục đích. Vậy nên anh em hoàn toàn có thể... tải nhiều bản rồi về thử nghiệm =))
 
-Sau đây là những distribute mà tôi thường sử dụng.
+Sau đây là những distribute mà tôi thường sử dụng:
+- Adoptium Eclipse Temurin.
+- Azul Zulu.
+- GraalVM Enterprise Edition (con hàng tôi thích nhất)
 ***
 
 ### **2.1. [Adoptium Eclipse Temurin](https://adoptium.net/temurin/releases/)**
