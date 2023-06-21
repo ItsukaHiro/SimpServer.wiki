@@ -23,7 +23,7 @@ Có một người tên Aikar đã viết ra đoạn mã này, thứ giúp anh e
 
 **NOTE:**
 - Trong trường hợp code sau không chạy, hãy thử bỏ `java ` ở đầu đi.
-- `-Xms` và `-Xmx` là 2 thông số quyết định xem bạn cấp cho Minecraft dùng bnh RAM (M = MB, G = GB). Như ví dụ trên, tôi setup cho Minecraft dùng tối đa 4096MB = 6GB RAM. **LUÔN ĐỂ 2 THÔNG SỐ NÀY BẰNG NHAU**.
+- `-Xms` và `-Xmx` là 2 thông số quyết định xem bạn cấp cho Minecraft dùng bnh RAM (M = MB, G = GB). Như ví dụ trên, tôi setup cho Minecraft dùng tối đa 4096MB = 4GB RAM. **LUÔN ĐỂ 2 THÔNG SỐ NÀY BẰNG NHAU**.
 - `XX:PermSize` có thể để 128 / 256 tuỳ trường hợp.
 - Nếu Launcher của bạn có mục setting Memory riêng (tức là setting Minecraft dùng bnh RAM ấy) thì hãy bỏ phần `-Xms4096M -Xmx4096M -XX:PermSize=128M` đi. Thay vào đó setup Min và Max của setting trên bằng nhau (bằng số RAM bạn muốn Minecraft dùng). Tương tự với `PermSize`
 
