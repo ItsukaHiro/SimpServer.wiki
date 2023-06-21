@@ -51,3 +51,34 @@ Vào `Launcher & Game References`, tại mục `Java/JRE` chọn `Configure...`,
 **LƯU Ý:** Cũng giống với MultiMC-fork, hãy bỏ các phần `-Xmx`, `-Xms` và `-XX:PermSize` đi, thay vào đó là dùng Setting của Legacy Launcher.
 ***
 
+# 2. Large Pages
+Windows có một cái khá kì, CPU có bộ nhớ Cache để quản lý giữ liệu rồi, nhưng Windows còn cho phép tạo thêm một Pages file (dung lượng 2MB) để lưu trữ các data liên quan tới Render Hình ảnh. Tận dụng tính năng này, ta có thể khiến có Minecraft tốt hơn 1 chút (MỘT CHÚT THÔI).
+
+Với Windows 10/11 Home: Hãy mở Command Prompt với quyền Admin (Run as Administrator), sau đó nhập dòng lệnh sau:
+
+`ntrights -u "account" +r SeLockMemoryPrivilege` với việc thay `acoount` bằng tên account PC của bạn. Có thể kiểm tra tên account bằng cách vào `Task Manager` và chọn phần `Users`.
+
+Với Windows 10/11 Pro trở lên: Hãy mở Local Security Policy. Sau đó trong thư mục `Local Policies` -> `User Rights Assignment`, hãy chọn `Lock Pages in Memory`:
+
+![image](https://github.com/ItsukaHiro/SimpServer/assets/64533662/f8013ca1-44e3-4a25-b78d-c0683b7bd6d6)
+
+Tại cửa sổ này, thêm tên account trên PC của bạn vào và `Apply`.
+
+Bây giờ, sau khi đã làm xong, hãy Restart PC của bạn (Của Home và Pro - từ bức này trở đi là giống nhau.)
+
+Sau khi khởi động lại, hãy truy cập vào thư mục của Java:
+- Nếu bạn cài Java cho Minecraft bằng Temurin / Azul Zulu, hãy tìm vào thư mục `Program Files` và `Program Files (x86)` rồi tìm tới thư mục Java (Với Temurin, nó nằm trong thư mục `Eclipse Adoptium`).
+- Nếu bạn cài Java bằng file.zip, hãy mở thư mục Java mà trước đây bạn đã giải nén.
+
+Lúc này:
+- Tìm tới file `java.exe` và `javaw.exe`.
+- Right-Click -> Properties
+- Mục Compatinility -> Tích chữ "v" `Run as Administrator`.
+
+Ngoài ra bạn cũng phải làm điểu tương tự với Launcher của bạn (cũng Right-Click ->...). 
+
+Cuối dùng, thêm 2 đoạn mã sau vào đằng sau JVM Arguments của Launcher:
+
+`-XX:+UseLargePages -XX:LargePageSizeInBytes=2m`
+
+Vậy là xong.
