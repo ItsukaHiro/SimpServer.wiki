@@ -9,4 +9,4 @@ Address: Hidden
 - Công thức chế tạo item.
 - [Cách để thay đổi skin trong server - **SKIN VTUBERS INCLUDED**](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A1ch-%C4%91%E1%BB%95i-skin-trong-server-(include-skin-c%E1%BB%A7a-Vtubers)).
 - [Lưu ý **DÀNH RIÊNG CHO NGƯỜI CHƠI MINECRAFT BE/PE**](https://github.com/ItsukaHiro/SimpServer/wiki/Bedrock-Edition---Pocket-Edition----Warning).
-- Special Tweaks (Minecraft JE).
+- [Special Tweaks (Minecraft JE).](https://github.com/ItsukaHiro/SimpServer/wiki/Special-Tweaks)
