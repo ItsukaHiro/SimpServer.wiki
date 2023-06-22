@@ -8,5 +8,6 @@ Address: Hidden
 - [Lưu ý khi sử dụng súng.](https://github.com/ItsukaHiro/SimpServer/wiki/L%C6%B0u-%C3%BD-khi-s%E1%BB%AD-d%E1%BB%A5ng-s%C3%BAng-trong-Server)
 - Công thức chế tạo item.
 - [Cách để thay đổi skin trong server - **SKIN VTUBERS INCLUDED**](https://github.com/ItsukaHiro/SimpServer/wiki/C%C3%A1ch-%C4%91%E1%BB%95i-skin-trong-server-(include-skin-c%E1%BB%A7a-Vtubers)).
+- [Lưu ý **DÀNH RIÊNG CHO NGƯỜI CHƠI MINECRAFT JAVA 1.20+**](https://github.com/ItsukaHiro/SimpServer/wiki/L%C6%B0u-%C3%BD-cho-c%C3%A1c-phi%C3%AAn-b%E1%BA%A3n-1.20-(%C4%91%E1%BB%95-l%C3%AAn))
 - [Lưu ý **DÀNH RIÊNG CHO NGƯỜI CHƠI MINECRAFT BE/PE**](https://github.com/ItsukaHiro/SimpServer/wiki/Bedrock-Edition---Pocket-Edition----Warning).
 - [Special Tweaks (Minecraft JE).](https://github.com/ItsukaHiro/SimpServer/wiki/Special-Tweaks)
