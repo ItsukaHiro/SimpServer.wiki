@@ -52,17 +52,17 @@
 - Uruha Rushia: `uruharushia`
 
 ### JP Gen 4 (HoloForce):
-- Amane Kanata:
-- Tsunomaki Watame:
-- Tokoyami Towa:
-- Himemori Luna:
-- Kiryu Coco:
+- Amane Kanata: `Amane_Kanata`
+- Tsunomaki Watame: `Tsunomakiwatame`
+- Tokoyami Towa: `Towasama`
+- Himemori Luna: `HimemoriLuna`
+- Kiryu Coco: `Kiryukoko`
 
 ### JP Gen 5 (NePoLaBo):
-- Yukihana Lamy:
-- Momosuzu Nene:
-- Shishiro Botan:
-- Omaru Polka:
+- Yukihana Lamy: `Lamy_Yukihana`
+- Momosuzu Nene: `supernenechii`
+- Shishiro Botan: `botaaan`
+- Omaru Polka: `omapol`
 
 ### JP Gen 6 (HoloX):
 - La+ Darkness:
