@@ -1,8 +1,17 @@
 # **Những điều đặc biệt của server bạn nên biết**
 ***
-
+## **Quái vật thù địch**
 - zombie (hay thây ma/xác sống): ở server này đã được nâng cấp AI (trí thông minh)
 >các khả năng zombie có thể làm: 
 + đặt/phá block (khối)
 + lao vào mặt người chơi
 + sức phòng thủ cao hơn bình thường
++ không còn bị cháy vào ban ngày
+***
+## **BLOOD MOON** (trăng máu)
+- đây là ngày đặc biệt nhất trong server, sẽ diễn ra sau **100** ngày
+>khi trăng máu diễn ra:
++ quái vật khỏe gấp **5 lần** bình thường
++ sức mạnh tấn công của quái vật **tăng 6 lần**
++ TUYỆT ĐỐI ĐỪNG MẤT MẠNG KHI TRĂNG MÁU ĐANG DIỄN RA! vì nếu chết khi đang diễn ra trăng máu, **TOÀN BỘ** vật phẩm (trừ ba lô) và lượng kinh nghiệm của bạn sẽ **BIẾN MẤT TOÀN BỘ**
++ **không thể ngủ khi có TRĂNG MÁU** 
