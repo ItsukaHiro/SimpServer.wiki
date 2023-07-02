@@ -9,7 +9,7 @@
 + không còn bị cháy vào ban ngày
 ***
 ## **BLOOD MOON** (trăng máu)
-- đây là ngày đặc biệt nhất trong server, sẽ diễn ra **100** ngày/1 lần
+- đây là ngày đặc biệt nhất trong server, sẽ diễn ra 1 lần sau mỗi **100** ngày
 >khi trăng máu diễn ra:
 + quái vật khỏe gấp **5 lần** bình thường
 + sức mạnh tấn công của quái vật **tăng 6 lần**
