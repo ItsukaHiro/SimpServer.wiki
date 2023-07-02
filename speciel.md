@@ -15,3 +15,6 @@
 + sức mạnh tấn công của quái vật **tăng 6 lần**
 + TUYỆT ĐỐI ĐỪNG MẤT MẠNG KHI TRĂNG MÁU ĐANG DIỄN RA! vì nếu chết khi đang diễn ra trăng máu, **TOÀN BỘ** vật phẩm (trừ ba lô) và lượng kinh nghiệm của bạn sẽ **BIẾN MẤT TOÀN BỘ**
 + **không thể ngủ khi có TRĂNG MÁU** 
++ khi trăng máu xuất hiện, **ZOMBIE BOSS** sẽ xuất hiện, hãy **cẩn thận** vì nó đánh thốn vl
++ quái vật khi diễn ra **trăng máu**  sẽ khiến player nhận debuff mỗi khi tấn công
++ quái vật xuất hiện dày đặc hơn
