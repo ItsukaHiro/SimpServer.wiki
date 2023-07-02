@@ -1,1 +1,8 @@
-đây là nơi tổng hợp các công thức chế tạo súng và các item của server
+# **khu vực tra cứu các công thức chế tạo item của server**
+***
+## **các nhóm item**
+*
+- súng
+- linh kiện súng
+- các loại vũ khí và vật phẩm hỗ trợ khác
+
