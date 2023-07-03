@@ -29,19 +29,19 @@
 ***
 ## **ENCHANT** (phù phép)
 `một số loại phù phép đã được nâng giới hạn cấp độ, danh sách như sau`:
-- protection (bảo vệ): 10
-- efficiency (hiệu suất): 6
-- unbreaking (chậm hỏng): 5
-- fire_aspect (gây cháy): 3
-- sharpness (sắc bén): 8
-- smite (hại thây ma): 8
-- sweeping (quét cạnh): 5
-- power (sức mạnh): 8
-- respiration (hô hấp): 5
-- blast_protection (bảo vệ khỏi vụ nổ): 10
-- depth_strider (sải bơi dưới nước): 5
-- feather_falling (bảo vệ khỏi sát thương rơi): 5
-- fire_protection (bảo vệ khỏi lửa): 10
-- projectile_protection (bảo vệ khỏi vật bắn ra): 10
-- thorns (gai): 5
-- quick_charge (nạp nhanh): 5
+- protection (bảo vệ): `10`
+- efficiency (hiệu suất): `6`
+- unbreaking (chậm hỏng): `5`
+- fire_aspect (gây cháy): `3`
+- sharpness (sắc bén): `8`
+- smite (hại thây ma): `8`
+- sweeping (quét cạnh): `5`
+- power (sức mạnh): `8`
+- respiration (hô hấp): `5`
+- blast_protection (bảo vệ khỏi vụ nổ): `10`
+- depth_strider (sải bơi dưới nước): `5`
+- feather_falling (bảo vệ khỏi sát thương rơi): `5`
+- fire_protection (bảo vệ khỏi lửa): `10`
+- projectile_protection (bảo vệ khỏi vật bắn ra): `10`
+- thorns (gai): `5`
+- quick_charge (nạp nhanh): `5`
