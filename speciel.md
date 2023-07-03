@@ -9,7 +9,7 @@
 + không còn bị cháy vào ban ngày
 ***
 ## **BLOOD MOON** (trăng máu)
-- đây là ngày đặc biệt nhất trong server, sẽ diễn ra 1 lần sau mỗi **100** ngày
+`đây là ngày đặc biệt nhất trong server, sẽ diễn ra 1 lần sau mỗi **100** ngày`
 >khi trăng máu diễn ra:
 + quái vật khỏe gấp **5 lần** bình thường
 + sức mạnh tấn công của quái vật **tăng 6 lần**
@@ -20,6 +20,6 @@
 + quái vật xuất hiện dày đặc hơn
 ***
 ## **extra heart** (tăng máu)
-- server có cơ chế tăng máu dựa trên level (cấp độ) exp (kinh nghiệm), cụ thể như sau:
-> cứ tăng **10 level** sẽ được cộng thêm **1 extra heart** (2 HP) 
-> việc tụt level exp cũng sẽ bị **trừ** số extra heart tương ứng
+`server có cơ chế tăng máu dựa trên level (cấp độ) exp (kinh nghiệm), cụ thể như sau`:
+- cứ tăng **10 level** sẽ được cộng thêm **1 extra heart** (2 HP) 
+- việc tụt level exp cũng sẽ bị **trừ** số extra heart tương ứng
