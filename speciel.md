@@ -18,6 +18,7 @@
 + khi trăng máu xuất hiện, **ZOMBIE BOSS** sẽ xuất hiện, hãy **cẩn thận** vì nó đánh thốn vl
 + quái vật khi diễn ra **trăng máu**  sẽ khiến player nhận debuff mỗi khi tấn công
 + quái vật xuất hiện dày đặc hơn
+- quái vật sẽ rơi ra khoáng sản khi chết
 ***
 ## **extra heart** (tăng máu)
 `server có cơ chế tăng máu dựa trên level (cấp độ) exp (kinh nghiệm), cụ thể như sau`:
