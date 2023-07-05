@@ -37,3 +37,4 @@ Uh thì để mô phỏng lại cơ chế súng ngoài đời và một số gam
 - RPG-7 (uh server có khẩu đó) là khẩu mà **ĐỪNG BAO GIỜ** nghĩ tới vụ Rocket Jump. Đứng đủ gần đã bay màu rồi chứ đứng nói tới bắn xuống chân.
 - Desert Eagle là khẩu súng **DUY NHẤT** có thể bắn bình thường khi có item bất kì ở tay phụ, có điều bạn sẽ **KHÔNG THỂ** ngắm bắn khi có item khác bên tay phụ.
 - Bạn **KHÔNG THỂ** gây sát thương cận chiến bằng súng.
+- Súng **KHÔNG THỂ** phá được end_crystal (pha lê end)
