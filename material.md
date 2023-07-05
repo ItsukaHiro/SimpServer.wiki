@@ -7,6 +7,7 @@
 ***
 ## **wooden board**
 `sử dụng để chế tạo AK-47, bạn cần đặt **GỖ SỒI ĐÃ CẠO VỎ** (stripped oak wood) vào **MÁY CẮT ĐÁ** (stonecutter) để có thể chế tạo **WOODEN BOARD**
+
 ![](https://media.discordapp.net/attachments/1126181936793128960/1126185504426180658/image.png)
 - **LƯU Ý**: `GỖ SỒI ĐÃ CẠO VỎ` khác với `THÂN CÂY GỖ SỒI ĐÃ CẠO VỎ`
 
