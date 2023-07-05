@@ -2,7 +2,7 @@
 ***
 ## **các nhóm item**
 ***
-- nguyên liệu
+- [nguyên liệu](https://github.com/ItsukaHiro/SimpServer/wiki/material)
 - linh kiện súng
 - súng
 - các loại vũ khí và vật phẩm hỗ trợ khác
