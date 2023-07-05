@@ -2,8 +2,8 @@
 ***
 ## **các nhóm item**
 ***
-- súng
 - nguyên liệu
 - linh kiện súng
+- súng
 - các loại vũ khí và vật phẩm hỗ trợ khác
 
