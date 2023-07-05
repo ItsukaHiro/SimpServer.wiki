@@ -6,7 +6,7 @@ Uh thì... tuy server có chơi súng đấy, cơ mà đây vẫn chỉ là Mine
 - Bắn: Chuột phải (Đặt block)
 - Nhắm/Aim: Chuột trái (Phá block)
 - Thay đạn/Reload: Q (Thả item)
-- Để đổi mode bắn (Single, Burst, Auto): Double-Sneak (Shift 2 lần liên tục) [**NOTE:** Hiện chỉ của FN FAL (2 mode) và FAMAS (3 mode) là sử dụng tính năng đổi mode bắn].
+- Để đổi mode bắn (Single, Burst, Auto): Double-Sneak (Shift 2 lần liên tục) [**NOTE**: chức năng này chỉ áp dụng cho những khẩu súng bắn liên thanh].
 
 *Uh xin lỗi bọn tôi cũng chịu không cho nút về như game bắn súng được. Tôi cũng là dân chơi FPS nên hiểu chứ :(((
 ***
