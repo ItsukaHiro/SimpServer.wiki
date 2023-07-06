@@ -1,0 +1,17 @@
+# **linh kiện súng**
+*các linh kiện của các loại súng khác nhau sẽ được xếp theo nhóm riêng*
+***
+- 452 Magnum
+- Desert Eagle
+- UZI ACP
+- FAMAS
+- FN FAL
+- M4A1
+- MG34
+- AK-47
+- AUG A3
+- Origin 12
+- DP-12
+- Kar98k
+- AX-50
+- RPG-7
