@@ -7,7 +7,7 @@
 - thuốc súng (gunpowder)
 - phôi vàng (gold ingot)
 - phôi đồng (copper ingot)
-->***SỬ DỤNG CHO: AK-47, MG34, Kar98k, FN FAL***
+> ***SỬ DỤNG CHO: AK-47, MG34, Kar98k, FN FAL***
 
 ![](https://media.discordapp.net/attachments/1126181936793128960/1126542336248262717/image.png)
 
