@@ -11,4 +11,12 @@
 ![](https://media.discordapp.net/attachments/1126181936793128960/1126185504426180658/image.png)
 - **LƯU Ý**: `GỖ SỒI ĐÃ CẠO VỎ`(stripped oak wood) khác với `THÂN CÂY GỖ SỒI ĐÃ CẠO VỎ`(stripped oak log)
 
+***
+## ***Thuốc súng***(gunpowder)
+- Nguyên liệu gồm:
+- `than`(hoặc than gỗ)
+- `cát`(có thể dùng cát đỏ hoặc cát thường đều được)
+- `sulfur`
+![](https://media.discordapp.net/attachments/1126181936793128960/1126386464142393355/image.png)
+
 
