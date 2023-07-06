@@ -17,6 +17,7 @@
 - `than`(hoặc than gỗ)
 - `cát`(có thể dùng cát đỏ hoặc cát thường đều được)
 - `sulfur`
+
 ![](https://media.discordapp.net/attachments/1126181936793128960/1126386464142393355/image.png)
 
 
