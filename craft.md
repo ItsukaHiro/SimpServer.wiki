@@ -6,5 +6,5 @@
 - [linh kiện súng](https://github.com/ItsukaHiro/SimpServer/wiki/gun-material)
 - súng
 - [đạn](https://github.com/ItsukaHiro/SimpServer/wiki/ammo)
-- các loại vũ khí và vật phẩm hỗ trợ khác
+- [các loại vũ khí và vật phẩm hỗ trợ khác](https://github.com/ItsukaHiro/SimpServer/wiki/support)
 
