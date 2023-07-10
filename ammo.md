@@ -49,7 +49,7 @@
 - phôi đồng (copper ingot)
 - phôi vàng (gold ingot)
 - thuốc súng (gunpowder)
-> **SỬ DỤNG CHO: AX-50***
+> ***SỬ DỤNG CHO: AX-50***
 
 ![](https://media.discordapp.net/attachments/1126181936793128960/1127833762663759912/image.png)
 ***
