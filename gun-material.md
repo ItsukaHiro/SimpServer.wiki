@@ -5,7 +5,7 @@
 - Desert Eagle
 - UZI ACP
 - [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/FAMAS)
-- FN FAL
+- [FN FAL](https://github.com/ItsukaHiro/SimpServer/wiki/FN_FAL)
 - [M4A1](https://github.com/ItsukaHiro/SimpServer/wiki/M4A1)
 - MG34
 - [AK-47](https://github.com/ItsukaHiro/SimpServer/wiki/AK%E2%80%9047)
