@@ -4,7 +4,7 @@
 - 452 Magnum
 - Desert Eagle
 - UZI ACP
-- FAMAS
+- [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/FAMAS)
 - FN FAL
 - [M4A1](https://github.com/ItsukaHiro/SimpServer/wiki/M4A1)
 - MG34
