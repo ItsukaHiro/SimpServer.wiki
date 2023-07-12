@@ -9,7 +9,7 @@
 - [M4A1](https://github.com/ItsukaHiro/SimpServer/wiki/M4A1)
 - MG34
 - [AK-47](https://github.com/ItsukaHiro/SimpServer/wiki/AK%E2%80%9047)
-- [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki)
+- [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki/AUG-A3)
 - Origin 12
 - DP-12
 - Kar98k
