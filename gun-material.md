@@ -2,7 +2,7 @@
 *các linh kiện của các loại súng khác nhau sẽ được xếp theo nhóm riêng*
 ***
 - [452 Magnum](https://github.com/ItsukaHiro/SimpServer/wiki/452-magnum)
-- Desert Eagle
+- [Desert Eagle](https://github.com/ItsukaHiro/SimpServer/wiki/Desert-Eagle)
 - UZI ACP
 - [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/FAMAS)
 - [FN FAL](https://github.com/ItsukaHiro/SimpServer/wiki/FN_FAL)
