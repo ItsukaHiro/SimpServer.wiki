@@ -1,7 +1,7 @@
 # **linh kiện súng**
 *các linh kiện của các loại súng khác nhau sẽ được xếp theo nhóm riêng*
 ***
-- 452 Magnum
+- [452 Magnum](https://github.com/ItsukaHiro/SimpServer/wiki/452-magnum)
 - Desert Eagle
 - UZI ACP
 - [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/FAMAS)
