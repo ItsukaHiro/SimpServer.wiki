@@ -12,6 +12,6 @@
 - [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki/AUG-A3)
 - Origin 12
 - DP-12
-- Kar98k
+- [Kar98k](https://github.com/ItsukaHiro/SimpServer/wiki/kar98k)
 - AX-50
 - RPG-7
