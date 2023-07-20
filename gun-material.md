@@ -10,7 +10,7 @@
 - MG34
 - [AK-47](https://github.com/ItsukaHiro/SimpServer/wiki/AK%E2%80%9047)
 - [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki/AUG-A3)
-- Origin 12
+- [Origin 12](https://github.com/ItsukaHiro/SimpServer/wiki/Origin%E2%80%9012)
 - [DP-12](https://github.com/ItsukaHiro/SimpServer/wiki/DP%E2%80%9012)
 - [Kar98k](https://github.com/ItsukaHiro/SimpServer/wiki/kar98k)
 - AX-50
