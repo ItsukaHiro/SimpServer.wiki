@@ -11,7 +11,7 @@
 - [AK-47](https://github.com/ItsukaHiro/SimpServer/wiki/AK%E2%80%9047)
 - [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki/AUG-A3)
 - Origin 12
-- DP-12
+- [DP-12](https://github.com/ItsukaHiro/SimpServer/wiki/DP%E2%80%9012)
 - [Kar98k](https://github.com/ItsukaHiro/SimpServer/wiki/kar98k)
 - AX-50
 - RPG-7
