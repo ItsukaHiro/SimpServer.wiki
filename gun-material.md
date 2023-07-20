@@ -14,4 +14,4 @@
 - [DP-12](https://github.com/ItsukaHiro/SimpServer/wiki/DP%E2%80%9012)
 - [Kar98k](https://github.com/ItsukaHiro/SimpServer/wiki/kar98k)
 - [AX-50](https://github.com/ItsukaHiro/SimpServer/wiki/AX%E2%80%9050)
-- RPG-7
+- [RPG-7](https://github.com/ItsukaHiro/SimpServer/wiki/RPG%E2%80%907)
