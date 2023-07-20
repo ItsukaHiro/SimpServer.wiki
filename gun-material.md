@@ -13,5 +13,5 @@
 - [Origin 12](https://github.com/ItsukaHiro/SimpServer/wiki/Origin%E2%80%9012)
 - [DP-12](https://github.com/ItsukaHiro/SimpServer/wiki/DP%E2%80%9012)
 - [Kar98k](https://github.com/ItsukaHiro/SimpServer/wiki/kar98k)
-- AX-50
+- [AX-50](https://github.com/ItsukaHiro/SimpServer/wiki/AX%E2%80%9050)
 - RPG-7
