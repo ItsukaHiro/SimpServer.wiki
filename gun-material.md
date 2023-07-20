@@ -3,7 +3,7 @@
 ***
 - [452 Magnum](https://github.com/ItsukaHiro/SimpServer/wiki/452-magnum)
 - [Desert Eagle](https://github.com/ItsukaHiro/SimpServer/wiki/Desert-Eagle)
-- UZI ACP
+- [UZI ACP](https://github.com/ItsukaHiro/SimpServer/wiki/UZI-ACP)
 - [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/FAMAS)
 - [FN FAL](https://github.com/ItsukaHiro/SimpServer/wiki/FN_FAL)
 - [M4A1](https://github.com/ItsukaHiro/SimpServer/wiki/M4A1)
