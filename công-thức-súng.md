@@ -9,7 +9,7 @@
 - [MG34](https://github.com/ItsukaHiro/SimpServer/wiki/mg34-craft)
 ***
 `marksman_rifles`
-- [Kar98k]
+- [Kar98k](https://github.com/ItsukaHiro/SimpServer/wiki/kar98k-craft)
 ***
 `pistols`
 - [452 Magnum](https://github.com/ItsukaHiro/SimpServer/wiki/452-magnum-craft)
