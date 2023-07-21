@@ -3,7 +3,7 @@
 - [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki/AUGA3)
 - [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/famas-craft)
 - [FN FAL](https://github.com/ItsukaHiro/SimpServer/wiki/fn-fal-craft)
-- [M4A1]
+- [M4A1](https://github.com/ItsukaHiro/SimpServer/wiki/M4A1-craft)
 ***
 `light_machine_guns`
 - [MG34]
