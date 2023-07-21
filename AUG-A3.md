@@ -1,7 +1,7 @@
 # **AUG A3**
 ***
 
-## **5.56 Barrel**
+## **300mm 5.56 Barrel**
 `nguyên liệu gồm:`
 - kim cương (Diamond)
 - khối vàng (Gold Block)
