@@ -1,7 +1,7 @@
 # **FN FAL**
 ***
 
-## **FN FAL Barrel**
+## **20" 7.62 Barrel**
 `nguyên liệu gồm:`
 - kim cương (Diamond)
 - khối vàng (Gold Block)
@@ -11,7 +11,7 @@
 ![](https://cdn.discordapp.com/attachments/1126181936793128960/1128720353867354242/image.png)
 ***
 
-## **AK Stock**
+## **Wooden 6P20 Stock**
 `nguyên liệu gồm:`
 - khối vàng (Gold Block)
 - khối sắt (Iron Block)
@@ -31,7 +31,7 @@
 ![](https://media.discordapp.net/attachments/1126181936793128960/1128262950814240899/image.png)
 ***
 
-## **Sniper Mag**
+## **Magpul PMAG AC**
 `nguyên liệu gồm:`
 - phôi vàng (Gold Ingot)
 - phôi sắt (Iron Ingot)
