@@ -2,7 +2,7 @@
 - [AK-47](https://github.com/ItsukaHiro/SimpServer/wiki/AK%E2%80%9047)
 - [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki/AUGA3)
 - [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/famas-craft)
-- [FN FAL]
+- [FN FAL](https://github.com/ItsukaHiro/SimpServer/wiki/fn-fal-craft)
 - [M4A1]
 ***
 `light_machine_guns`
