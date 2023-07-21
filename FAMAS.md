@@ -1,7 +1,7 @@
 # **FAMAS**
 ***
 
-## **5.56 Barrel**
+## **300mm 5.56 Barrel**
 `nguyên liệu gồm:`
 - kim cương (Diamond)
 - khối vàng (Gold Block)
@@ -32,7 +32,7 @@
 ![](https://media.discordapp.net/attachments/1126181936793128960/1128262950814240899/image.png)
 ***
 
-## **AR Mag**
+## **Magpul PMAG M3**
 `nguyên liệu gồm:`
 - phôi vàng (Gold Ingot)
 - phôi sắt (Iron Ingot)
