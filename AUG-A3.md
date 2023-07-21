@@ -32,7 +32,7 @@
 ![](https://media.discordapp.net/attachments/1126181936793128960/1128262950814240899/image.png)
 ***
 
-## **Frontgrip**
+## **KAC VPG**
 `nguyên liệu gồm:`
 - phôi sắt (Iron Ingot)
 - gậy (Stick)
@@ -40,7 +40,7 @@
 ![](https://media.discordapp.net/attachments/1126181936793128960/1128559029296308306/image.png)
 ***
 
-## **AR Mag**
+## **Magpul PMAG M3**
 `nguyên liệu gồm:`
 - phôi vàng (Gold Ingot)
 - phôi sắt (Iron Ingot)
