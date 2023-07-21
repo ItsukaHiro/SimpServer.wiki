@@ -1,5 +1,5 @@
 `assault_rifles`
-- [AK-47]
+- [AK-47](https://github.com/ItsukaHiro/SimpServer/wiki/AK%E2%80%9047)
 - [AUG A3]
 - [FAMAS]
 - [FN FAL]
