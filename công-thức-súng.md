@@ -6,7 +6,7 @@
 - [M4A1](https://github.com/ItsukaHiro/SimpServer/wiki/M4A1-craft)
 ***
 `light_machine_guns`
-- [MG34]
+- [MG34](https://github.com/ItsukaHiro/SimpServer/wiki/mg34-craft)
 ***
 `marksman_rifles`
 - [Kar98k]
