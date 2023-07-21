@@ -12,7 +12,7 @@
 - [Kar98k]
 ***
 `pistols`
-- [452 Magnum]
+- [452 Magnum](https://github.com/ItsukaHiro/SimpServer/wiki/452-magnum-craft)
 - [Desert Eagle]
 ***
 `rocket_launchers`
