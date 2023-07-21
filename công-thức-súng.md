@@ -1,14 +1,29 @@
-[452 Magnum]
-[Desert Eagle]
-[UZI ACP]
-[FAMAS]
-[FN FAL]
-[M4A1]
-[MG34]
-[AK-47]
-[AUG A3]
-[Origin 12]
-[DP-12]
-[Kar98k]
-[AX-50]
-[RPG-7]
+`assault_rifles`
+- [AK-47]
+- [AUG A3]
+- [FAMAS]
+- [FN FAL]
+- [M4A1]
+***
+`light_machine_guns`
+- [MG34]
+***
+`marksman_rifles`
+- [Kar98k]
+***
+`pistols`
+- [452 Magnum]
+- [Desert Eagle]
+***
+`rocket_launchers`
+- [RPG-7]
+***
+`shotguns`
+- [Origin 12]
+- [DP-12]
+***
+`sniper_rifles`
+- [AX-50]
+***
+`sub_machine_guns`
+- [UZI ACP]
