@@ -1,6 +1,6 @@
 # **Kar98k**
 ***
-## **Kar98K Barrel**
+## **Kar98K 700mm Barrel**
 `nguyên liệu gồm:`
 - kim cương (Diamond)
 - khối vàng (Gold Block)
