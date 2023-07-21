@@ -12,7 +12,7 @@
 ![](https://cdn.discordapp.com/attachments/1126181936793128960/1131257728673779802/image.png)
 ***
 
-## **Cylinder**
+## **452 Cylinder**
 `nguyên liệu gồm:`
 - phôi vàng (Gold Ingot)
 - hạt sắt (Iron Nugget)
