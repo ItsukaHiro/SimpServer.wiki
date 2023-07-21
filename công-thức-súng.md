@@ -1,7 +1,7 @@
 `assault_rifles`
 - [AK-47](https://github.com/ItsukaHiro/SimpServer/wiki/AK%E2%80%9047)
 - [AUG A3](https://github.com/ItsukaHiro/SimpServer/wiki/AUGA3)
-- [FAMAS]
+- [FAMAS](https://github.com/ItsukaHiro/SimpServer/wiki/famas-craft)
 - [FN FAL]
 - [M4A1]
 ***
