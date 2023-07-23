@@ -16,7 +16,7 @@
 - [Desert Eagle](https://github.com/ItsukaHiro/SimpServer/wiki/Desert-Eagle-craft)
 ***
 `rocket_launchers`
-- [RPG-7]
+- [RPG-7](https://github.com/ItsukaHiro/SimpServer/wiki/RPG%E2%80%907-craft)
 ***
 `shotguns`
 - [Origin 12]
