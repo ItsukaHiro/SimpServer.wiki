@@ -26,4 +26,4 @@
 - [AX-50](https://github.com/ItsukaHiro/SimpServer/wiki/AX%E2%80%9050-craft)
 ***
 `sub_machine_guns`
-- [UZI ACP]
+- [UZI ACP](https://github.com/ItsukaHiro/SimpServer/wiki/UZI-craft)
