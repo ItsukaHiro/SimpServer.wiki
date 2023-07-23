@@ -21,7 +21,7 @@
 ![](https://cdn.discordapp.com/attachments/1126181936793128960/1131257728673779802/image.png)
 ***
 
-## **Handgun Mag**
+## **LWRCI Magazine**
 `nguyên liệu gồm:`
 - phôi vàng (Gold Ingot)
 - phôi sắt (Iron Ingot)
@@ -30,7 +30,7 @@
 ![](https://cdn.discordapp.com/attachments/1126181936793128960/1131260242831880293/image.png)
 ***
 
-## **Fortis Stock**
+## **Fortis LA Stock**
 `nguyên liệu gồm:`
 - khối vàng (Gold Block)
 - khối sắt (Iron Block)
