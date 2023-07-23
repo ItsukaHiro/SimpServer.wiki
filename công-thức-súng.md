@@ -20,7 +20,7 @@
 ***
 `shotguns`
 - [Origin 12](https://github.com/ItsukaHiro/SimpServer/wiki/Origin%E2%80%9012-craft)
-- [DP-12]
+- [DP-12](https://github.com/ItsukaHiro/SimpServer/wiki/DP%E2%80%9012-craft)
 ***
 `sniper_rifles`
 - [AX-50]
