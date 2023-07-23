@@ -1,7 +1,7 @@
 # **RPG-7**
 ***
 
-## **RPG-7 Barrel**
+## **950mm Rocket Launcher Barrel**
 `nguyên liệu gồm:`
 - phôi netherite (Netherite Ingot)
 - pha lê end (End Crystal)
@@ -30,7 +30,7 @@
 ![](https://media.discordapp.net/attachments/1126181936793128960/1128262950814240899/image.png)
 ***
 
-## **Frontgrip**
+## **Kac VPG**
 `nguyên liệu gồm:`
 - phôi sắt (Iron Ingot)
 - gậy (Stick)
