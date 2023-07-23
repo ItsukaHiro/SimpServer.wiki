@@ -23,7 +23,7 @@
 - [DP-12](https://github.com/ItsukaHiro/SimpServer/wiki/DP%E2%80%9012-craft)
 ***
 `sniper_rifles`
-- [AX-50]
+- [AX-50](https://github.com/ItsukaHiro/SimpServer/wiki/AX%E2%80%9050-craft)
 ***
 `sub_machine_guns`
 - [UZI ACP]
