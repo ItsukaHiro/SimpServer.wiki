@@ -1,7 +1,7 @@
 # **Origin-12**
 ***
 
-## **Shotgun Barrel**
+## **500mm Smoothbore**
 `nguyên liệu gồm:`
 - kim cương (Diamond)
 - khối vàng (Gold Block)
@@ -12,7 +12,7 @@
 ![](https://cdn.discordapp.com/attachments/1126181936793128960/1131629680215212273/image.png)
 ***
 
-## **Fortis Stock**
+## **Fortis LA Stock**
 `nguyên liệu gồm:`
 - khối vàng (Gold Block)
 - khối sắt (Iron Block)
@@ -31,7 +31,7 @@
 ![](https://media.discordapp.net/attachments/1126181936793128960/1128262950814240899/image.png)
 ***
 
-## **Shotgun Mag**
+## **Fortis Origin 12 Mag**
 `nguyên liệu gồm:`
 - phôi vàng (Gold Ingot)
 - phôi sắt (Iron Ingot)
