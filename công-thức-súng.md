@@ -19,7 +19,7 @@
 - [RPG-7](https://github.com/ItsukaHiro/SimpServer/wiki/RPG%E2%80%907-craft)
 ***
 `shotguns`
-- [Origin 12]
+- [Origin 12](https://github.com/ItsukaHiro/SimpServer/wiki/Origin%E2%80%9012-craft)
 - [DP-12]
 ***
 `sniper_rifles`
